@@ -144,7 +144,11 @@ operations(){
 
 	        for item in "${ops[@]}"; do
 
-			echo "$item"
+			if [[ "$item" = *"upper"* ]]; then
+
+				echo "Yes its upper"
+			fi
+
         done
 
 	
