@@ -147,6 +147,13 @@ operations(){
 			if [[ "$item" = *"upper"* ]]; then
 
 				echo "Yes its upper"
+
+			fi
+			if [[ "$item" = *"lower"* ]]; then
+
+				echo "Yes its lower"
+			else
+				echo "No reverse,prepend,append,dedupe"
 			fi
 
         done
