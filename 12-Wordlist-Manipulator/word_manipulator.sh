@@ -154,17 +154,19 @@ operations(){
 
 				echo "Yes its lower"
 			fi
-				echo "No reverse,prepend,append,dedupe"
 
 			if [[ "$item" = *"reverse"* ]]; then
 
 				echo "Yes its reverse"
+			fi
 
+			if [[ "$item" = *"prepend:"* ]]; then
+
+				echo "Yes its prepand"
 			fi
 
         done
 
-	
 }
 while getopts ":f:p:o:" opts;
 do
