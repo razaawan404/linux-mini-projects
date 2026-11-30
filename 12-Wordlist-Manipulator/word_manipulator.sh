@@ -133,11 +133,13 @@ run(){
 	printf "\n"
 	printf "[*] %s...\n" "Applying Operation"
 
-	operations "$proc"
+	operations "$proc" "$file" "$output"
 }
 operations(){
 
 	ops="$1"
+	file="$2"
+	output="$3"
 
 	echo -e "\n"
 	echo "Operations: $ops"
@@ -146,7 +148,19 @@ operations(){
 
 			if [[ "$item" = *"upper"* ]]; then
 
-				echo "Yes its upper"
+				counter=0
+
+				for word in "$file"; do
+
+				((counter++))
+
+					echo "${word^^}" >> "$output"
+					if (( counter == 10 )); then
+
+						printf "%-10s : done → 10 words\n" "[+] upper" 
+						break
+					fi
+				done 
 
 			fi
 
@@ -165,6 +179,16 @@ operations(){
 				echo "Yes its prepand"
 			fi
 
+			if [[ "$item" = *"append:"* ]]; then
+
+				echo "Yes its append"
+			fi
+
+			if [[ "$item" = *"dedupe"* ]]; then
+
+				echo "Yes its dedupe"
+
+			fi
         done
 
 }
