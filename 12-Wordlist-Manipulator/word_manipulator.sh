@@ -69,12 +69,7 @@ validate_output(){
 		return 1
 	fi
 
-	if [[ -f "$output" ]]; then
-
-		echo "Error: File already exist"
-		return 1
-	fi
-
+	> "$output"
 	echo "$output"
 }
 main(){
@@ -134,6 +129,7 @@ run(){
 	printf "[*] %s...\n" "Applying Operation"
 
 	operations "$proc" "$file" "$output"
+
 }
 operations(){
 
@@ -150,17 +146,17 @@ operations(){
 
 				counter=0
 
-				for word in "$file"; do
+				while IFS= read -r line; do
 
 				((counter++))
 
-					echo "${word^^}" >> "$output"
+					echo "${line^^}" >> "$output"
 					if (( counter == 10 )); then
 
-						printf "%-10s : done → 10 words\n" "[+] upper" 
+						printf "%-15s : done → 10 words\n" "[+] upper" 
 						break
 					fi
-				done 
+				done < "$file"
 
 			fi
 
@@ -204,3 +200,4 @@ do
 done
 
 main "$file" "$output" "${proc[@]}"
+
