@@ -153,16 +153,31 @@ operations(){
 					echo "${line^^}" >> "$output"
 					if (( counter == 10 )); then
 
-						printf "%-15s : done → 10 words\n" "[+] upper" 
+						printf "%-20s : done → 10 words\n" "[+] upper" 
 						break
 					fi
-				done < "$file"
+				done < <(sed -n '1,10p' "$file")
 
 			fi
 
 			if [[ "$item" = *"lower"* ]]; then
 
-				echo "Yes its lower"
+				counter=0
+
+                                while IFS= read -r line; do
+
+                                ((counter++))
+
+                                        echo "${line,,}" >> "$output"
+                                        if (( counter == 10 )); then
+
+                                                printf "%-20s : done → 10 words\n" "[+] lower" 
+                                                break
+                                        fi
+
+                                done < <(sed -n '11,20p' "$file")
+
+
 			fi
 
 			if [[ "$item" = *"reverse"* ]]; then

@@ -8,3 +8,13 @@
 .FORWARD
 .GIT/HEAD
 .HISTORY
+.hta
+.htaccess
+.htpasswd
+.listing
+.listings
+.mysql_history
+.passwd
+.perf
+.profile
+.rhosts
