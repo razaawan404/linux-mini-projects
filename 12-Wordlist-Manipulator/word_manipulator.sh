@@ -182,7 +182,22 @@ operations(){
 
 			if [[ "$item" = *"reverse"* ]]; then
 
-				echo "Yes its reverse"
+				counter=0
+
+                                while IFS= read -r line; do
+
+                                ((counter++))
+
+                                        echo "$line" | rev >> "$output"
+                                        if (( counter == 10 )); then
+
+                                                printf "%-20s : done → 10 words\n" "[+] reverse" 
+                                                break
+                                        fi
+
+                                done < <(sed -n '21,30p' "$file")
+
+
 			fi
 
 			if [[ "$item" = *"prepend:"* ]]; then
