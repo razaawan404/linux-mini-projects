@@ -202,7 +202,25 @@ operations(){
 
 			if [[ "$item" = *"prepend:"* ]]; then
 
-				echo "Yes its prepand"
+				counter=0
+				prefix="${item#prepend:}"
+
+                                while IFS= read -r line; do
+
+                                ((counter++))
+
+					result="${prefix}${line}"
+					echo "$result" >> "$output"
+
+                                        if (( counter == 10 )); then
+
+                                                printf "%-20s : done → 10 words\n" "[+] prepend" 
+                                                break
+                                        fi
+
+                                done < <(sed -n '31,40p' "$file")
+
+
 			fi
 
 			if [[ "$item" = *"append:"* ]]; then
