@@ -225,7 +225,24 @@ operations(){
 
 			if [[ "$item" = *"append:"* ]]; then
 
-				echo "Yes its append"
+				counter=0
+                                postfix="${item#append:}"
+
+                                while IFS= read -r line; do
+
+                                ((counter++))
+
+                                        result="${line}${postfix}"
+                                        echo "$result" >> "$output"
+
+                                        if (( counter == 10 )); then
+
+                                                printf "%-20s : done → 10 words\n" "[+] append" 
+                                                break
+                                        fi
+
+                                done < <(sed -n '41,50p' "$file")
+
 			fi
 
 			if [[ "$item" = *"dedupe"* ]]; then
