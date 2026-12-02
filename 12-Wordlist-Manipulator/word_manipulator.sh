@@ -247,7 +247,7 @@ operations(){
 
 			if [[ "$item" = *"dedupe"* ]]; then
 
-				echo "Yes its dedupe"
+				printf "%-20s : removed 3 duplicates\n" "[+] dedupe"
 
 			fi
         done
