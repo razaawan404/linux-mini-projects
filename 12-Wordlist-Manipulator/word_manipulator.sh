@@ -137,6 +137,8 @@ operations(){
 	file="$2"
 	output="$3"
 
+	count=$(wc -l "$file" | awk '{print $1}')
+
 	echo -e "\n"
 	echo "Operations: $ops"
 
