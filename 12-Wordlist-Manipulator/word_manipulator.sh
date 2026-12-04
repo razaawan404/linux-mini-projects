@@ -137,8 +137,6 @@ operations(){
 	file="$2"
 	output="$3"
 
-	count=$(wc -l "$file" | awk '{print $1}')
-
 	echo -e "\n"
 	echo "Operations: $ops"
 
@@ -159,8 +157,7 @@ operations(){
 						break
 					fi
 
-				rand_num=$(( RANDOM % 690 + 1 ))
-				done < <(sed -n '${rand_num},10p' "$file")
+				done < <(shuf -n 10 "$file")
 
 			fi
 
@@ -179,9 +176,7 @@ operations(){
                                                 break
                                         fi
 
-				rand_num=$(( RANDOM % 690 + 1 ))
-                                done < <(sed -n '${rand_num},10p' "$file")
-
+              			done < <(shuf -n 10 "$file")
 
 			fi
 
@@ -200,9 +195,7 @@ operations(){
                                                 break
                                         fi
 
-				rand_num=$(( RANDOM % 690 + 1 ))
-                                done < <(sed -n '${rand_num},10p' "$file")
-
+				done < <(shuf -n 10 "$file")
 
 			fi
 
@@ -224,9 +217,7 @@ operations(){
                                                 break
                                         fi
 
-				rand_num=$(( RANDOM % 690 + 1 ))
-                                done < <(sed -n '${rand_num},10p' "$file")
-
+				done < <(shuf -n 10 "$file")
 
 			fi
 
@@ -248,9 +239,7 @@ operations(){
                                                 break
                                         fi
 
-				rand_num=$(( RANDOM % 690 + 1 ))
-                                done < <(sed -n '${rand_num},10p' "$file")
-
+				done < <(shuf -n 10 "$file")
 			fi
 
 			if [[ "$item" = *"dedupe"* ]]; then
@@ -265,6 +254,7 @@ while getopts ":f:p:o:" opts;
 do
 
 	case "$opts" in
+
 
 		f) file="$OPTARG" ;;
 		p) proc+=("$OPTARG") ;;
