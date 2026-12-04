@@ -158,7 +158,9 @@ operations(){
 						printf "%-20s : done → 10 words\n" "[+] upper" 
 						break
 					fi
-				done < <(sed -n '1,10p' "$file")
+
+				rand_num=$(( RANDOM % 690 + 1 ))
+				done < <(sed -n '${rand_num},10p' "$file")
 
 			fi
 
@@ -177,7 +179,8 @@ operations(){
                                                 break
                                         fi
 
-                                done < <(sed -n '11,20p' "$file")
+				rand_num=$(( RANDOM % 690 + 1 ))
+                                done < <(sed -n '${rand_num},10p' "$file")
 
 
 			fi
@@ -197,7 +200,8 @@ operations(){
                                                 break
                                         fi
 
-                                done < <(sed -n '21,30p' "$file")
+				rand_num=$(( RANDOM % 690 + 1 ))
+                                done < <(sed -n '${rand_num},10p' "$file")
 
 
 			fi
@@ -220,7 +224,8 @@ operations(){
                                                 break
                                         fi
 
-                                done < <(sed -n '31,40p' "$file")
+				rand_num=$(( RANDOM % 690 + 1 ))
+                                done < <(sed -n '${rand_num},10p' "$file")
 
 
 			fi
@@ -243,7 +248,8 @@ operations(){
                                                 break
                                         fi
 
-                                done < <(sed -n '41,50p' "$file")
+				rand_num=$(( RANDOM % 690 + 1 ))
+                                done < <(sed -n '${rand_num},10p' "$file")
 
 			fi
 
