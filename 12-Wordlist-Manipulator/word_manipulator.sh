@@ -133,9 +133,9 @@ run(){
 }
 operations(){
 
-	ops="$1"
-	file="$2"
-	output="$3"
+	local ops="$1"
+	local file="$2"
+	local output="$3"
 
 	echo -e "\n"
 	echo "Operations: $ops"
@@ -143,8 +143,6 @@ operations(){
 	        for item in "${ops[@]}"; do
 
 			if [[ "$item" = *"upper"* ]]; then
-
-				counter=0
 
 				while IFS= read -r line; do
 
@@ -157,8 +155,6 @@ operations(){
 
 			if [[ "$item" = *"lower"* ]]; then
 
-				counter=0
-
                                 while IFS= read -r line; do
 
                                  	echo "${line,,}" >> "$output"
@@ -170,8 +166,6 @@ operations(){
 
 			if [[ "$item" = *"reverse"* ]]; then
 
-				counter=0
-
                                 while IFS= read -r line; do
 
                                 	echo "$line" | rev >> "$output"
@@ -182,7 +176,6 @@ operations(){
 
 			if [[ "$item" = *"prepend:"* ]]; then
 
-				counter=0
 				prefix="${item#prepend:}"
 
                                 while IFS= read -r line; do
