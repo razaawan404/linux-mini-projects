@@ -148,17 +148,11 @@ operations(){
 
 				while IFS= read -r line; do
 
-				((counter++))
-
 					echo "${line^^}" >> "$output"
-					if (( counter == 10 )); then
-
-						printf "%-20s : done → 10 words\n" "[+] upper" 
-						break
-					fi
 
 				done < <(shuf -n 10 "$file")
 
+				printf "%-20s : done → 10 words\n" "[+] upper" 
 			fi
 
 			if [[ "$item" = *"lower"* ]]; then
@@ -167,16 +161,10 @@ operations(){
 
                                 while IFS= read -r line; do
 
-                                ((counter++))
-
-                                        echo "${line,,}" >> "$output"
-                                        if (( counter == 10 )); then
-
-                                                printf "%-20s : done → 10 words\n" "[+] lower" 
-                                                break
-                                        fi
+                                 	echo "${line,,}" >> "$output"
 
               			done < <(shuf -n 10 "$file")
+				printf "%-20s : done → 10 words\n" "[+] lower"
 
 			fi
 
@@ -186,17 +174,10 @@ operations(){
 
                                 while IFS= read -r line; do
 
-                                ((counter++))
-
-                                        echo "$line" | rev >> "$output"
-                                        if (( counter == 10 )); then
-
-                                                printf "%-20s : done → 10 words\n" "[+] reverse" 
-                                                break
-                                        fi
+                                	echo "$line" | rev >> "$output"
 
 				done < <(shuf -n 10 "$file")
-
+				printf "%-20s : done → 10 words\n" "[+] reverse"
 			fi
 
 			if [[ "$item" = *"prepend:"* ]]; then
@@ -206,40 +187,25 @@ operations(){
 
                                 while IFS= read -r line; do
 
-                                ((counter++))
-
 					result="${prefix}${line}"
 					echo "$result" >> "$output"
 
-                                        if (( counter == 10 )); then
-
-                                                printf "%-20s : done → 10 words\n" "[+] prepend" 
-                                                break
-                                        fi
-
 				done < <(shuf -n 10 "$file")
 
+				printf "%-20s : done → 10 words\n" "[+] prepend"
 			fi
 
 			if [[ "$item" = *"append:"* ]]; then
 
-				counter=0
                                 postfix="${item#append:}"
 
                                 while IFS= read -r line; do
 
-                                ((counter++))
-
                                         result="${line}${postfix}"
                                         echo "$result" >> "$output"
 
-                                        if (( counter == 10 )); then
-
-                                                printf "%-20s : done → 10 words\n" "[+] append" 
-                                                break
-                                        fi
-
 				done < <(shuf -n 10 "$file")
+				printf "%-20s : done → 10 words\n" "[+] append"
 			fi
 
 			if [[ "$item" = *"dedupe"* ]]; then
@@ -263,4 +229,3 @@ do
 done
 
 main "$file" "$output" "${proc[@]}"
-
