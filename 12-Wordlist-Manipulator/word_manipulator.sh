@@ -133,10 +133,10 @@ run(){
 }
 operations(){
 
-	local ops="$1"
 	local file="$2"
 	local output="$3"
-
+	shift 2
+	local ops=("@$")
 	echo -e "\n"
 	echo "Operations: $ops"
 
