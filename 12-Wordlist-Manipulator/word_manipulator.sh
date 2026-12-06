@@ -153,6 +153,11 @@ operations(){
 				   shuf -n 10 "$file" | awk '{print tolower($0)' >> "$output"
 				   printf "%-20s : done → 10 words\n" "[+] lower"
 				   ;;
+
+				reverse)
+                		   shuf -n 10 "$file" | rev >> "$output"
+                		   printf "%-20s : done → 10 words\n" "[+] reverse"
+                		   ;;
 		done
 }
 while getopts ":f:p:o:" opts;
