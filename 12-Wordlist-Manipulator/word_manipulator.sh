@@ -138,76 +138,22 @@ operations(){
 	shift 2
 	local ops=("@$")
 	echo -e "\n"
-	echo "Operations: $ops"
+	echo "Operations: ${ops[*]}"
 
 	        for item in "${ops[@]}"; do
 
-			if [[ "$item" = *"upper"* ]]; then
+			case "$item" in
 
-				while IFS= read -r line; do
+				upper)
+				   shuf -n 10 "$file" | awk '{print toupper($0)}' >> "$output"
+				   printf "%-20s : done → 10 words\n" "[+] upper"
+				   ;;
 
-					echo "${line^^}" >> "$output"
-
-				done < <(shuf -n 10 "$file")
-
-				printf "%-20s : done → 10 words\n" "[+] upper" 
-			fi
-
-			if [[ "$item" = *"lower"* ]]; then
-
-                                while IFS= read -r line; do
-
-                                 	echo "${line,,}" >> "$output"
-
-              			done < <(shuf -n 10 "$file")
-				printf "%-20s : done → 10 words\n" "[+] lower"
-
-			fi
-
-			if [[ "$item" = *"reverse"* ]]; then
-
-                                while IFS= read -r line; do
-
-                                	echo "$line" | rev >> "$output"
-
-				done < <(shuf -n 10 "$file")
-				printf "%-20s : done → 10 words\n" "[+] reverse"
-			fi
-
-			if [[ "$item" = *"prepend:"* ]]; then
-
-				prefix="${item#prepend:}"
-
-                                while IFS= read -r line; do
-
-					result="${prefix}${line}"
-					echo "$result" >> "$output"
-
-				done < <(shuf -n 10 "$file")
-
-				printf "%-20s : done → 10 words\n" "[+] prepend"
-			fi
-
-			if [[ "$item" = *"append:"* ]]; then
-
-                                postfix="${item#append:}"
-
-                                while IFS= read -r line; do
-
-                                        result="${line}${postfix}"
-                                        echo "$result" >> "$output"
-
-				done < <(shuf -n 10 "$file")
-				printf "%-20s : done → 10 words\n" "[+] append"
-			fi
-
-			if [[ "$item" = *"dedupe"* ]]; then
-
-				printf "%-20s : removed 3 duplicates\n" "[+] dedupe"
-
-			fi
-        done
-
+				lower)
+				   shuf -n 10 "$file" | awk '{print tolower($0)' >> "$output"
+				   printf "%-20s : done → 10 words\n" "[+] lower"
+				   ;;
+		done
 }
 while getopts ":f:p:o:" opts;
 do
