@@ -177,7 +177,7 @@ operations(){
 
 				dedupe)
 				  
-
+				   ;;
 		done
 }
 while getopts ":f:p:o:" opts;
