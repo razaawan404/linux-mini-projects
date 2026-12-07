@@ -158,6 +158,26 @@ operations(){
                 		   shuf -n 10 "$file" | rev >> "$output"
                 		   printf "%-20s : done → 10 words\n" "[+] reverse"
                 		   ;;
+
+				prepend:*)
+				   local prefix="${item#prepend:}"
+				   while IFS= read -r line; do
+					echo "${prefix}${line}" >> "$output"
+				   done < <(shuf -n 10 "$file")
+				   printf "%-20s : done → 10 words\n" "[+] prepend"
+				   ;;
+
+				append:*)
+				   local postfix="${item#append:}"
+				   while IFS= read -r line; do
+					echo "${postfix}${line}" >> "$output"
+				   done < <(shuf -n 10 "$file")
+				   printf "%-20s : done → 10 words\n" "[+] append"
+				   ;;
+
+				dedupe)
+				  
+
 		done
 }
 while getopts ":f:p:o:" opts;
