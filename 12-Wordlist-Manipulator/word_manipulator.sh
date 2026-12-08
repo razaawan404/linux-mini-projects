@@ -114,7 +114,7 @@ run(){
 	output="$3"
 
 	count=$(wc -l "$file" | awk '{print $1}')
-	date_=$(date +%Y-%m-%d %H:%M)
+	_date=$(date +"%Y-%m-%d %H-%M")
 
 	printf "\n=================================\n"
 	printf "%5s %-10s\n" " " "Wordlist Manipulator"
@@ -122,7 +122,7 @@ run(){
 	printf "%5s %-10s : %s\n" " " "Output" "$output"
 	printf "%5s %-10s : %s\n" " " "Ops" "${proc[@]}"
 	printf "%5s %-10s : %s\n" " " "Words" "$count"
-	printf "%5s %-10s : %s\n" " " "Date" "$date_"
+	printf "%5s %-10s : %s\n" " " "Date" "$_date"
 	printf "=================================\n"
 
 	printf "\n"
@@ -182,7 +182,7 @@ operations(){
 					!seen[$0]++ { print > "out.tmp" ; next }
 					{ dupes++ }
 					END { print dupes + 0 }
-					' "$output") && mv "out.tmp" "$output"
+					' "$output") && [[ -f "out.tmp" ]] &&  mv "out.tmp" "$output"
 
 					printf "%-20s : done → removed %d words\n" "[+] dedupe" "$removed"
 				  else
