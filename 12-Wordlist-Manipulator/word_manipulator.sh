@@ -128,15 +128,15 @@ run(){
 	printf "\n"
 	printf "[*] %s...\n" "Applying Operation"
 
-	operations "$proc" "$file" "$output"
+	operations "$file" "$output" "${proc[@]}"
 
 }
 operations(){
 
-	local file="$2"
-	local output="$3"
+	local file="$1"
+	local output="$2"
 	shift 2
-	local ops=("@$")
+	local ops=("$@")
 	echo -e "\n"
 	echo "Operations: ${ops[*]}"
 
@@ -150,7 +150,7 @@ operations(){
 				   ;;
 
 				lower)
-				   shuf -n 10 "$file" | awk '{print tolower($0)' >> "$output"
+				   shuf -n 10 "$file" | awk '{print tolower($0)}' >> "$output"
 				   printf "%-20s : done → 10 words\n" "[+] lower"
 				   ;;
 
@@ -176,8 +176,22 @@ operations(){
 				   ;;
 
 				dedupe)
-				  
-				   ;;
+				   local removed
+				  if [[ -s "$output" ]]; then
+				   removed=$(awk '
+					!seen[$0]++ { print > "out.tmp" ; next }
+					{ dupes++ }
+					END { print dupes + 0 }
+					' "$output") && mv "out.tmp" "$output"
+
+					printf "%-20s : done → removed %d words\n" "[+] dedupe" "$removed"
+				  else
+       					 printf "%-20s : skipped (output file is empty)\n" "[!] dedupe"
+    				  fi
+
+				  ;;
+			  esac
+
 		done
 }
 while getopts ":f:p:o:" opts;
