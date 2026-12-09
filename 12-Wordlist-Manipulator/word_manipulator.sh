@@ -69,7 +69,7 @@ validate_output(){
 		return 1
 	fi
 
-	> "$output"
+#	> "$output"
 	echo "$output"
 }
 main(){
