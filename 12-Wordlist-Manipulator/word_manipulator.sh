@@ -188,8 +188,12 @@ operations(){
 				  else
        					 printf "%-20s : skipped (output file is empty)\n" "[!] dedupe"
     				  fi
-
 				  ;;
+
+				length:*:*)
+
+					echo "Now working on length"
+				;;
 			  esac
 
 		done
