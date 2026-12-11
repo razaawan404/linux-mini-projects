@@ -194,7 +194,10 @@ operations(){
 
 				  local temp="${item#length:}"
 				  local min="${temp%%:*}"
-				  local max="${temp
+				  local max="${temp##*:}"
+
+				  echo "Min len: $min"
+				  echo "Max len: $max"
 				;;
 			  esac
 
