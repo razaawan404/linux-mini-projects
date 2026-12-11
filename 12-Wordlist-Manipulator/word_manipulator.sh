@@ -192,7 +192,9 @@ operations(){
 
 				length:*:*)
 
-					echo "Now working on length"
+				  local temp="${item#length:}"
+				  local min="${temp%%:*}"
+				  local max="${temp
 				;;
 			  esac
 
