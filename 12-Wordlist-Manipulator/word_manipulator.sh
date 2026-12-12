@@ -196,8 +196,10 @@ operations(){
 				  local min="${temp%%:*}"
 				  local max="${temp##*:}"
 
-				  echo "Min len: $min"
-				  echo "Max len: $max"
+				  if [[ -s "$output" ]]; then
+
+					removed=$(awk 'length>=$min && length<=$max' "$leng.txt")
+				fi
 				;;
 			  esac
 
