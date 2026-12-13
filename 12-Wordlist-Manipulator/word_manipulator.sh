@@ -199,7 +199,6 @@ operations(){
 
 					removed=$(awk
 					     -v min="$min" -v max="$max" 'length>=min && length<=max' "$output")
-					echo "$removed"
 
 
 				 else
