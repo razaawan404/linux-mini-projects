@@ -174,7 +174,6 @@ operations(){
 				   done < <(shuf -n 10 "$file")
 				   printf "%-20s : done → 10 words\n" "[+] append"
 				   ;;
-
 				dedupe)
 				   local removed
 				  if [[ -s "$output" ]]; then
@@ -198,8 +197,14 @@ operations(){
 
 				  if [[ -s "$output" ]]; then
 
-					removed=$(awk 'length>=$min && length<=$max' "$leng.txt")
-				fi
+					removed=$(awk
+					     -v min="$min" -v max="$max" 'length>=min && length<=max' "$output")
+					echo "$removed"
+
+
+				 else
+                                         printf "%-20s : skipped (output file is empty)\n" "[!] dedupe"
+                                 fi
 				;;
 			  esac
 
