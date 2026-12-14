@@ -198,11 +198,13 @@ operations(){
 				  if [[ -s "$output" ]]; then
 
 					removed=$(awk
-					     -v min="$min" -v max="$max" 'length>=min && length<=max' "$output")
+					     -v min="$min" -v max="$max" 'length>=min && length<=max  { print > "out.tmp" ; dupes++ }' 
+						"$output") && [[ -f "out.tmp" ]] && mv "out.tmp" "$output"
 
+					printf "%-20s : done → removed %d words outside range\n" "[+] length" "$removed"
 
 				 else
-                                         printf "%-20s : skipped (output file is empty)\n" "[!] dedupe"
+                                         printf "%-20s : skipped (output file is empty)\n" "[!] length"
                                  fi
 				;;
 			  esac
