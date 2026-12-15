@@ -197,11 +197,21 @@ operations(){
 
 				  if [[ -s "$output" ]]; then
 
-					removed=$(awk
-					     -v min="$min" -v max="$max" 'length>=min && length<=max  { print > "out.tmp" ; dupes++ }' 
-						"$output") && [[ -f "out.tmp" ]] && mv "out.tmp" "$output"
+					rm -f "out.tmp"
 
+					removed=$(awk -v min="$min" -v max="$max" '
+						length >= min && length <= max { print > "out.tmp"; next }
+						{ count++ }
+						END { print count + 0 }
+						' "$output")
+
+					if [[ -f "out.tmp" ]]; then
+
+					mv "out.tmp" "$output"
 					printf "%-20s : done → removed %d words outside range\n" "[+] length" "$removed"
+					else
+					printf "%-20s : skipped (no words matched range)\n" "[!] length"
+					fi
 
 				 else
                                          printf "%-20s : skipped (output file is empty)\n" "[!] length"
