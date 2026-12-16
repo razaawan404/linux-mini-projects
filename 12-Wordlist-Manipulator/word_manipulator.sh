@@ -217,6 +217,10 @@ operations(){
                                          printf "%-20s : skipped (output file is empty)\n" "[!] length"
                                  fi
 				;;
+				cap)
+
+					
+				;;
 			  esac
 
 		done
