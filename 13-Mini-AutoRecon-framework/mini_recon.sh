@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 
+
 while getopts ":t:o:" opts; do
 
 	case "$opts" in
@@ -10,5 +11,4 @@ while getopts ":t:o:" opts; do
 	esac
 done
 
-echo "$target"
-echo "$output"
+validate_args "$target" "$output"
