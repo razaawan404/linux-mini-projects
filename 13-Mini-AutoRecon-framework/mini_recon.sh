@@ -1,6 +1,48 @@
 #!/usr/bin/env bash
 
 
+t_validation(){
+
+	local t_url="$1"
+
+	if [[ -z "$t_url" ]]; then
+
+		echo "./mini_recon.sh: option requires an argument -- t"
+		return 1
+	fi
+
+	if [[ ! "$t_url" =~ ^https?://[a-zA-Z0-9._-]+(:[0-9]+)?(/.*)?$ ]]; then
+
+		echo "Invalid Url: Correct Format (http(s)//target.com)"
+		return 1
+	fi
+
+}
+
+o_validation(){
+
+	local output="$1"
+}
+validate_args(){
+
+	local target="$1"
+	local output="$2"
+
+	if ! v_t=$(t_validation "$target"); then
+
+		echo "$v_t"
+		return 1
+	fi
+
+	if ! v_o=$(o_validation "$output"); then
+
+		echo "$v_o"
+		return 1
+	fi
+
+	main "$v_t" "$v_o"
+
+}
 while getopts ":t:o:" opts; do
 
 	case "$opts" in
