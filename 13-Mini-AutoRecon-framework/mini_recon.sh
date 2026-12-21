@@ -17,12 +17,10 @@ t_validation(){
 		return 1
 	fi
 
+	echo "$t_url"
+
 }
 
-o_validation(){
-
-	local output="$1"
-}
 validate_args(){
 
 	local target="$1"
@@ -34,11 +32,6 @@ validate_args(){
 		return 1
 	fi
 
-	if ! v_o=$(o_validation "$output"); then
-
-		echo "$v_o"
-		return 1
-	fi
 
 	main "$v_t" "$v_o"
 
