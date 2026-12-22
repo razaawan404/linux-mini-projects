@@ -20,7 +20,18 @@ t_validation(){
 	echo "$t_url"
 
 }
+o_validation(){
 
+	local output="$1"
+
+	if [[ -z "$output" ]]; then
+
+		echo "./mini_recon.sh: option requires an argument -- o"
+		return 1
+	fi
+
+	echo "$output"
+}
 validate_args(){
 
 	local target="$1"
@@ -32,9 +43,22 @@ validate_args(){
 		return 1
 	fi
 
+	if ! v_o=$(o_validation "$output"); then
+
+		echo "$v_o"
+		return 1
+	fi
 
 	main "$v_t" "$v_o"
 
+}
+main(){
+
+	local target="$1"
+	local output="$2"
+
+	echo "$target"
+	echo "$output"
 }
 while getopts ":t:o:" opts; do
 
