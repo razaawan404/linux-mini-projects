@@ -57,8 +57,14 @@ main(){
 	local target="$1"
 	local output="$2"
 
-	echo "$target"
-	echo "$output"
+	local dte=$(date +"%Y-%m%-d %H-%M")
+
+	printf "\n=================================\n"
+	printf "%5s %s\n" " " "Mini AutoRecon"
+	printf "%5s %-10s : %s\n" " " "Target" "$target"
+	printf "%5s %-10s : %s\n" " " "Output" "$output/$target_$dte"
+	printf "%5s %-10s : %s\n" " " "Date" "$dte"
+	printf "=================================\n"
 }
 while getopts ":t:o:" opts; do
 
