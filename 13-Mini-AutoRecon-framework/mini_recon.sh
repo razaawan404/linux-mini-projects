@@ -22,7 +22,8 @@ t_validation(){
 }
 o_validation(){
 
-	local output="$1"
+	local path="$1"
+	local dte=$(date +"%Y-%m%-d")
 
 	if [[ -z "$output" ]]; then
 
@@ -30,7 +31,12 @@ o_validation(){
 		return 1
 	fi
 
-	echo "$output"
+	if [[ -n "$path" ]]; then
+
+		path="${path%/}/"
+	fi
+
+	echo "$path"
 }
 validate_args(){
 
@@ -57,14 +63,20 @@ main(){
 	local target="$1"
 	local output="$2"
 
-	local dte=$(date +"%Y-%m%-d %H-%M")
+	local date_time=$(date +"%Y-%m-%d %H-%M")
 
-	printf "\n=================================\n"
+	local dte=$(date +"%Y-%m-%d")
+
+	local clean_url="${target%:*}"
+	path="${output}${clean_url}_${dte}"
+
+
+	printf "\n=========================================\n"
 	printf "%5s %s\n" " " "Mini AutoRecon"
 	printf "%5s %-10s : %s\n" " " "Target" "$target"
-	printf "%5s %-10s : %s\n" " " "Output" "$output/$target_$dte"
-	printf "%5s %-10s : %s\n" " " "Date" "$dte"
-	printf "=================================\n"
+	printf "%5s %-10s : %s\n" " " "Output" "$path"
+	printf "%5s %-10s : %s\n" " " "Date" "$date_time"
+	printf "===========================================\n"
 }
 while getopts ":t:o:" opts; do
 
