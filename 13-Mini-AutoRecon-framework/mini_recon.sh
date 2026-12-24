@@ -70,13 +70,25 @@ main(){
 	local clean_url="${target%:*}"
 	path="${output}${clean_url}_${dte}"
 
-
 	printf "\n=========================================\n"
 	printf "%5s %s\n" " " "Mini AutoRecon"
 	printf "%5s %-10s : %s\n" " " "Target" "$target"
 	printf "%5s %-10s : %s\n" " " "Output" "$path"
 	printf "%5s %-10s : %s\n" " " "Date" "$date_time"
 	printf "===========================================\n"
+
+
+	find_modules
+}
+find_modules(){
+
+	echo -e "\n[*] Loading modules..."
+
+	count=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+		-o -type f -name "*.sh" -print | wc -l)
+
+	echo "[+] Found $count modules"
+
 }
 while getopts ":t:o:" opts; do
 
