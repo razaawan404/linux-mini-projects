@@ -89,7 +89,9 @@ find_modules(){
 
 	echo "[+] Found $count modules"
 
+	echo "[MODULE] "
 }
+
 while getopts ":t:o:" opts; do
 
 	case "$opts" in
