@@ -87,9 +87,14 @@ find_modules(){
 	count=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
 		-o -type f -name "*.sh" -print | wc -l)
 
+	nikato=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+                -o -type f -name "*.sh" -print | grep -Eo 'mini_nikato')
+
+
 	echo "[+] Found $count modules"
 
-	echo "[MODULE] "
+	echo "[MODULE] mini_nikato.sh"
+	echo "[*] Running..."
 }
 
 while getopts ":t:o:" opts; do
