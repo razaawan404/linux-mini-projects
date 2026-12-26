@@ -87,7 +87,7 @@ find_modules(){
 	count=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
 		-o -type f -name "*.sh" -print | wc -l)
 
-	echo "[+] Found $count modules"
+	echo -e "[+] Found $count modules\n\n"
 
 	Running_Modules
 }
@@ -96,8 +96,11 @@ Running_Modules(){
 	mapfile -t modules < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
 
-	echo "$modules"
+	for mod in "${modules[@]}"; 
+	do
 
+		echo -e "$mod"
+	done
 
 }
 while getopts ":t:o:" opts; do
