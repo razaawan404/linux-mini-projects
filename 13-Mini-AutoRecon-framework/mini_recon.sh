@@ -93,8 +93,8 @@ find_modules(){
 }
 Running_Modules(){
 
-	modules=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
-                -o -type f -name "*.sh" -print | grep -Eo '/[a-zA-Z0-9_-]+.sh')
+	mapfile -t modules < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+                -o -type f -name "*.sh" -printf "%f\n")
 
 	echo "$modules"
 
