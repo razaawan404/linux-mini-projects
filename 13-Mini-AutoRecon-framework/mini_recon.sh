@@ -93,13 +93,18 @@ find_modules(){
 }
 Running_Modules(){
 
+	local path=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+                -o -type f -name "*.sh" -print)
+
 	mapfile -t modules < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
+
+	echo "$path"
 
 	for mod in "${modules[@]}"; 
 	do
 
-		echo -e "$mod"
+		echo "$mods"
 	done
 
 }
