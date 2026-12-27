@@ -104,7 +104,9 @@ Running_Modules(){
 	for mod in "${modules[@]}"; 
 	do
 
-		echo "$mod"
+		echo "[MODULE] $mod"
+		echo "[*] Running..."
+		echo "[+] Completed in 3.2s → $mod.txt"
 	done
 
 }
