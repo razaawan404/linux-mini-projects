@@ -85,12 +85,12 @@ scan(){
 			if ! filtering "$st_code" "$3"; then 
 
  				echo "[+] $st_code → /$line"
-				 ((ok_status++))
+				 ((ok_status++)) 
                         	ok_endpoints+=("/$line")
 			fi
 		done < "$2"
 
-		  final_report $ok_status $word_count ok_endpoints
+		final_report $ok_status $word_count ok_endpoints
 	else
 
 	echo "==================================================="
