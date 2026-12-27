@@ -104,7 +104,7 @@ Running_Modules(){
 	for mod in "${modules[@]}"; 
 	do
 
-		echo "$mods"
+		echo "$mod"
 	done
 
 }
