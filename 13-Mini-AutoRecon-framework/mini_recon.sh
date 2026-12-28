@@ -93,21 +93,22 @@ find_modules(){
 }
 Running_Modules(){
 
-	local path=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
-                -o -type f -name "*.sh" -print)
+	mapfile -t path < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+                -o -type f -name "*.sh" -printf "%f\n")
 
 	mapfile -t modules < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
 
-	echo "$path"
 
-	for mod in "${modules[@]}"; 
-	do
+	echo "${path[0]}"
 
-		echo "[MODULE] $mod"
-		echo "[*] Running..."
-		echo "[+] Completed in 3.2s → $mod.txt"
-	done
+#	for mod in "${modules[@]}"; 
+#	do
+
+		#echo "[MODULE] $mod"
+		#echo "[*] Running..."
+		#echo "[+] Completed in 3.2s → $mod.txt"
+#	done
 
 }
 while getopts ":t:o:" opts; do
