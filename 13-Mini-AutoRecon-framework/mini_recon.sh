@@ -100,7 +100,7 @@ Running_Modules(){
                 -o -type f -name "*.sh" -printf "%f\n")
 
 
-	echo "${path[0]}"
+	./home/knight/Projects/linux-labs/mini_projects/${modules[@]}
 
 #	for mod in "${modules[@]}"; 
 #	do
