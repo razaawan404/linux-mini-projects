@@ -100,15 +100,20 @@ Running_Modules(){
                 -o -type f -name "*.sh" -printf "%f\n")
 
 
-	./home/knight/Projects/linux-labs/mini_projects/${modules[@]}
+	for mod in "${modules[@]}"; 
+	do
 
-#	for mod in "${modules[@]}"; 
-#	do
+		case "$mod" in
 
+		   mini_nikato.sh)
+
+			start_time=
+			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
+		$scrp
 		#echo "[MODULE] $mod"
 		#echo "[*] Running..."
 		#echo "[+] Completed in 3.2s → $mod.txt"
-#	done
+	done
 
 }
 while getopts ":t:o:" opts; do
