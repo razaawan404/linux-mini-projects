@@ -78,9 +78,12 @@ main(){
 	printf "===========================================\n"
 
 
-	find_modules
+	find_modules "$target" "$output"
 }
 find_modules(){
+
+	local target="$1"
+	local output="$2"
 
 	echo -e "\n[*] Loading modules..."
 
@@ -89,11 +92,12 @@ find_modules(){
 
 	echo -e "[+] Found $count modules\n\n"
 
-	Running_Modules "$target"
+	Running_Modules "$target" "$output"
 }
 Running_Modules(){
 
-	local url="$1"
+	local target="$1"
+	local output="$2"
 
 	mapfile -t path < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
@@ -109,18 +113,28 @@ Running_Modules(){
 
 		   mini_nikato.sh)
 
-			start_time=$(date +%s%N)
+			start=$(date +%s%N)
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
-			output=$($scrp -u "$1")
-		#echo "[MODULE] $mod"
+			path_name=$(find /home/knight/Projects/linux-labs/mini_projects -name "path_names.txt" -print -quit)
+
+			OUT_DIR="$PWD"
+
+			echo "[MODULE] $mod"
 			echo "[*] Running..."
-			echo "[+] Completed in 3.2s → $mod.txt"
-                   	end_time=$(date +%s%N)
+
+			(
+				> "$OUT_DIR/$mod.txt"
+				cd "$(dirname "$path_name")" || exit 1
+				$scrp -u "$target" >> "$OUT_DIR/$mod.txt"
+
+			)
+                   	end=$(date +%s%N)
 
 			elapsed=$((end - start))
 
-		        in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
+			in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
 
+			printf "[+] Completed in %ss → %s\n" "$in_sec" "$mod.txt"
 		esac
 
 	done
