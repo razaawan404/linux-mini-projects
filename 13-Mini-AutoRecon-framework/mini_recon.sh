@@ -107,12 +107,20 @@ Running_Modules(){
 
 		   mini_nikato.sh)
 
-			start_time=
+			start_time=$(date +%s%N)
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
 		$scrp
 		#echo "[MODULE] $mod"
 		#echo "[*] Running..."
 		#echo "[+] Completed in 3.2s → $mod.txt"
+                   	end_time=$(date +%s%N)
+
+			elapsed=$((end - start))
+
+		        in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
+
+
+
 	done
 
 }
