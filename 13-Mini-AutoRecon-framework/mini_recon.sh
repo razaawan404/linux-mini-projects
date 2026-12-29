@@ -89,9 +89,11 @@ find_modules(){
 
 	echo -e "[+] Found $count modules\n\n"
 
-	Running_Modules
+	Running_Modules "$target"
 }
 Running_Modules(){
+
+	local url="$1"
 
 	mapfile -t path < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
@@ -109,17 +111,17 @@ Running_Modules(){
 
 			start_time=$(date +%s%N)
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
-		$scrp
+			output=$($scrp -u "$1")
 		#echo "[MODULE] $mod"
-		#echo "[*] Running..."
-		#echo "[+] Completed in 3.2s → $mod.txt"
+			echo "[*] Running..."
+			echo "[+] Completed in 3.2s → $mod.txt"
                    	end_time=$(date +%s%N)
 
 			elapsed=$((end - start))
 
 		        in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
 
-
+		esac
 
 	done
 
