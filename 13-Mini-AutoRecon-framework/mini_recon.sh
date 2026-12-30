@@ -113,19 +113,22 @@ Running_Modules(){
 
 		   mini_nikato.sh)
 
-			start=$(date +%s%N)
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
 			path_name=$(find /home/knight/Projects/linux-labs/mini_projects -name "path_names.txt" -print -quit)
 
-			OUT_DIR="$PWD"
+			trim_filename="${mod%.sh}"
+                        out_file="$PWD/${trim_filename}.txt"
+
+                        > "$out_file"
+
+			start=$(date +%s%N)
 
 			echo "[MODULE] $mod"
 			echo "[*] Running..."
 
 			(
-				> "$OUT_DIR/$mod.txt"
 				cd "$(dirname "$path_name")" || exit 1
-				$scrp -u "$target" >> "$OUT_DIR/$mod.txt"
+				$scrp -u "$target" >> "$out_file"
 
 			)
                    	end=$(date +%s%N)
@@ -134,7 +137,38 @@ Running_Modules(){
 
 			in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
 
-			printf "[+] Completed in %ss → %s\n" "$in_sec" "$mod.txt"
+			printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
+
+			printf "\n\n"
+		;;
+		  log_parser.sh)
+
+			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
+			file=$(find /home/knight/Projects/linux-labs/mini_projects -name "access.log" -print -quit)
+
+
+			trim_filename="${mod%.sh}"
+			out_file="$PWD/${trim_filename}.txt"
+
+			> "$out_file"
+			start=$(date +%s%N)
+
+			echo "[MODULE] $mod"
+                        echo "[*] Running..."
+
+			(
+				cd "$(dirname "$file")" || exit 1
+				$scrp -f "$file" -t "apache"  >> "$out_file"
+			)
+			end=$(date +%s%N)
+
+                        elapsed=$((end - start))
+
+                        in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
+
+                        printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
+
+			printf "\n\n"
 		esac
 
 	done

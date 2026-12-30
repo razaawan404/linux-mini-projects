@@ -1,0 +1,57 @@
+
+============================================
+
+        Mine Nikato
+        Target  : https://localhost:9000
+        Date    : 2026-12-31 01-24
+
+============================================
+
+[*] Starting scan..
+
+
+[SERVER INFO]
+
+
+
+[EXPOSED FILES]
+
+
+[DANGEROUS METHODS]
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+[!] [MED]   GET                  → enabled — file upload possible
+
+==========================
+[HIGH]     : 0
+[MED]      : 30
+[LOW]      : 0
+[*] Time   : 1.22s
+==========================

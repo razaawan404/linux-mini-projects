@@ -1,0 +1,53 @@
+==================================
+   File       : /home/knight/Projects/linux-labs/mini_projects/10-Log-Parser/access.log
+   Type       : apache
+   Lines      : 1443
+   Date       : 2026-12-31 01:24
+==================================
+
+[TOP 5 IPs]
+  142     192.168.1.105
+  89      10.0.0.23
+  45      172.16.0.4
+  32      192.168.1.1
+  12      8.8.8.8
+
+
+[STATUS CODES]
+  1206    200
+  241     204
+  144     404
+  91      403
+  14      201
+  13      500
+  2       429
+  2       405
+  2       401
+  2       400
+  2       304
+  2       302
+  2       301
+  1       504
+  1       503
+  1       502
+
+
+[TOP 5 ENDPOINTS]
+  342     /index.html
+  142     /admin
+  89      /login
+  45      /wp-admin
+  12      /.env
+
+
+[SUSPICIOUS ACTIVITY]
+[!] 192.168.1.105   → 142 requests — possible scanner
+[!] 192.168.1.105   → 18 requests to /admin — brute force suspected
+[!] /.env           → accessed 12 times — sensitive file probe
+[!] /wp-admin       → accessed 45 times — times — WordPress attack
+
+====================================
+[*] Total lines  : 1443
+[*] Unique Ips   : 384
+[*] Time         : 0.47s
+====================================
