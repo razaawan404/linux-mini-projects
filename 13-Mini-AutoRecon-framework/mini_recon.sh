@@ -169,6 +169,12 @@ Running_Modules(){
                         printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
 
 			printf "\n\n"
+
+		mini_whatweb.sh)
+
+
+
+		;;
 		esac
 
 	done
