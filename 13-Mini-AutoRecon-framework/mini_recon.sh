@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-#PATH="/home/knight/Projects/linux-labs/mini_projects"
+ALL_PATH="/home/knight/Projects/linux-labs/mini_projects"
 t_validation(){
 
 	local t_url="$1"
@@ -87,7 +87,7 @@ find_modules(){
 
 	echo -e "\n[*] Loading modules..."
 
-	count=$(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+	count=$(find "$ALL_PATH" -path "*/13-Mini-AutoRecon-framework" -prune \
 		-o -type f -name "*.sh" -print | wc -l)
 
 	echo -e "[+] Found $count modules\n\n"
@@ -99,10 +99,10 @@ Running_Modules(){
 	local target="$1"
 	local output="$2"
 
-	mapfile -t path < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+	mapfile -t path < <(find "$ALL_PATH" -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
 
-	mapfile -t modules < <(find /home/knight/Projects/linux-labs/mini_projects -path "*/13-Mini-AutoRecon-framework" -prune \
+	mapfile -t modules < <(find "$ALL_PATH" -path "*/13-Mini-AutoRecon-framework" -prune \
                 -o -type f -name "*.sh" -printf "%f\n")
 
 
@@ -113,8 +113,8 @@ Running_Modules(){
 
 		   mini_nikato.sh)
 
-			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
-			path_name=$(find /home/knight/Projects/linux-labs/mini_projects -name "path_names.txt" -print -quit)
+			scrp=$(find "$ALL_PATH" -name "$mod")
+			path_name=$(find "$ALL_PATH" -name "path_names.txt" -print -quit)
 
 			trim_filename="${mod%.sh}"
                         out_file="$PWD/${trim_filename}.txt"
@@ -128,7 +128,7 @@ Running_Modules(){
 
 			(
 				cd "$(dirname "$path_name")" || exit 1
-				$scrp -u "$target" >> "$out_file"
+				$scrp -u "$target"  >> "$out_file"
 
 			)
                    	end=$(date +%s%N)
@@ -144,8 +144,8 @@ Running_Modules(){
 
 		  log_parser.sh)
 
-			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
-			file=$(find /home/knight/Projects/linux-labs/mini_projects -name "access.log" -print -quit)
+			scrp=$(find "$ALL_PATH" -name "$mod")
+			file=$(find "$ALL_PATH" -name "access.log" -print -quit)
 
 
 			trim_filename="${mod%.sh}"
@@ -153,7 +153,6 @@ Running_Modules(){
 
 			> "$out_file"
 			start=$(date +%s%N)
-
 			echo "[MODULE] $mod"
                         echo "[*] Running..."
 
@@ -174,7 +173,7 @@ Running_Modules(){
 
 		mini_whatweb.sh)
 
-			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
+			scrp=$(find "$ALL_PATH" -name "$mod")
 
 			trim_filename="${mod%.sh}.txt"
 
@@ -201,13 +200,12 @@ Running_Modules(){
 
 		mini_Gobuster.sh)
 
-		       scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
-		       file=$(find /home/knight/Projects/linux-labs/mini_projects -name "small.txt" -print -quit)
+		       scrp=$(find "$ALL_PATH" -name "$mod")
+		       file=$(find "$ALL_PATH" -name "small.txt" -print -quit)
 
-		       trim_filename="${mod%.sh}"
-		       out_file="$PWD/${trim_filename}.txt"
+		       trim_filename="${mod%.sh}.txt"
 
- 		       > "$out_file"
+ 		       > "$trim_filename"
 
 		       echo "[MODULE] $mod"
                        echo "[*] Running..."
@@ -216,8 +214,7 @@ Running_Modules(){
 
 		      (
 
-			#cd "$(dirname "$file")" || exit 1
-			$scrp -u "$target" -w "$file" >> "$out_file"
+			$scrp -u "$target" -w "$file" >> "$trim_filename"
 
 		      )
 
@@ -231,7 +228,8 @@ Running_Modules(){
 
                       printf "\n\n"
 		;;
-		esac
+
+	esac
 
 	done
 
@@ -247,3 +245,4 @@ while getopts ":t:o:" opts; do
 done
 
 validate_args "$target" "$output"
+
