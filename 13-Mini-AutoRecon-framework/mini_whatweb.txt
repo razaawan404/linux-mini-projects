@@ -2,7 +2,7 @@
 ===========================================
       Mini WhatWeb
       Target     : http://localhost:3000
-      Date       : 2027-01-02 00:03
+      Date       : 2027-01-02 00:18
 ============================================
 
 [*] Fetching target...
@@ -25,33 +25,5 @@
 
 =================================
 [*] Total Found : 0 technologies
-[*] Time       : 0.06s
-=================================
-===========================================
-      Mini WhatWeb
-      Target     : http://localhost:3000
-      Date       : 2027-01-02 00:12
-============================================
-
-[*] Fetching target...
-
-
-[HEADERS]
-[+] Server         : 
-[+] Powered-By     : 
-[+] Cookie         : 
-
-
-[TECHNOLOGIES]
-
-
-[MISSING SECURITY HEADERS]
-[!] Content-Security-Policy   : missing
-[!] Referrer-Policy           : missing
-[!] Strict-Transport-Security : missing
-
-
-=================================
-[*] Total Found : 0 technologies
-[*] Time       : 0.06s
+[*] Time       : 0.05s
 =================================

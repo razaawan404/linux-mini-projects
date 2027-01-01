@@ -175,7 +175,7 @@ Running_Modules(){
 
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
 
-			trim_filename="${mod%.sh}"
+			trim_filename="${mod%.sh}.txt"
 
 			> "$trim_filename"
 
@@ -185,7 +185,7 @@ Running_Modules(){
 			echo "[MODULE] $mod"
                         echo "[*] Running..."
 
-			$scrp -u "$target" >> "$trim_filename.txt"
+			$scrp -u "$target" >> "$trim_filename"
 
 			end=$(date +%s%N)
 
