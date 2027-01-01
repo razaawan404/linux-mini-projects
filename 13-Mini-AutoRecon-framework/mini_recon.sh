@@ -169,6 +169,7 @@ Running_Modules(){
                         printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
 
 			printf "\n\n"
+		;;
 
 		mini_whatweb.sh)
 
@@ -178,7 +179,7 @@ Running_Modules(){
 
 			> "$trim_filename"
 
-			start=$(date %N%s)
+			start=$(date +%s%N)
 
 
 			echo "[MODULE] $mod"
@@ -186,7 +187,7 @@ Running_Modules(){
 
 			$scrp -u "$target" >> "$trim_filename.txt"
 
-			end=$(date %N%s)
+			end=$(date +%s%N)
 
 			elapsed=$(( end - start ))
 

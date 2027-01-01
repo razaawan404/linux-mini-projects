@@ -2,7 +2,7 @@
    File       : /home/knight/Projects/linux-labs/mini_projects/10-Log-Parser/access.log
    Type       : apache
    Lines      : 1443
-   Date       : 2026-12-31 01:24
+   Date       : 2027-01-02 00:12
 ==================================
 
 [TOP 5 IPs]
@@ -49,5 +49,5 @@
 ====================================
 [*] Total lines  : 1443
 [*] Unique Ips   : 384
-[*] Time         : 0.47s
+[*] Time         : 0.66s
 ====================================
