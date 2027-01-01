@@ -184,7 +184,18 @@ Running_Modules(){
 			echo "[MODULE] $mod"
                         echo "[*] Running..."
 
-			$scrp -u
+			$scrp -u "$target" >> "$trim_filename.txt"
+
+			end=$(date %N%s)
+
+			elapsed=$(( end - start ))
+
+			in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
+
+                        printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
+
+                        printf "\n\n"
+
 		;;
 		esac
 
