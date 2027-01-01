@@ -175,6 +175,16 @@ Running_Modules(){
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
 
 			trim_filename="${mod%.sh}"
+
+			> "$trim_filename"
+
+			start=$(date %N%s)
+
+
+			echo "[MODULE] $mod"
+                        echo "[*] Running..."
+
+
 		;;
 		esac
 
