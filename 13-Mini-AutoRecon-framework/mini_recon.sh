@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-
+#PATH="/home/knight/Projects/linux-labs/mini_projects"
 t_validation(){
 
 	local t_url="$1"
@@ -140,7 +140,8 @@ Running_Modules(){
 			printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
 
 			printf "\n\n"
-		;;
+		  ;;
+
 		  log_parser.sh)
 
 			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
@@ -193,10 +194,42 @@ Running_Modules(){
 
 			in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
 
-                        printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename.txt"
+                        printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename"
 
                         printf "\n\n"
+		;;
 
+		mini_Gobuster.sh)
+
+		       scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
+		       file=$(find /home/knight/Projects/linux-labs/mini_projects -name "small.txt" -print -quit)
+
+		       trim_filename="${mod%.sh}"
+		       out_file="$PWD/${trim_filename}.txt"
+
+ 		       > "$out_file"
+
+		       echo "[MODULE] $mod"
+                       echo "[*] Running..."
+
+		       start=$(date +%s%N)
+
+		      (
+
+			#cd "$(dirname "$file")" || exit 1
+			$scrp -u "$target" -w "$file" >> "$out_file"
+
+		      )
+
+		      end=$(date +%s%N)
+
+		      elapsed=$(( end - start ))
+
+		      in_sec=$(awk "BEGIN {printf \"%.2f\", $elapsed / 1000000000}")
+
+                      printf "[+] Completed in %ss → %s\n" "$in_sec" "$trim_filename"
+
+                      printf "\n\n"
 		;;
 		esac
 

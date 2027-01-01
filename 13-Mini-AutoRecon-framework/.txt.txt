@@ -1,0 +1,1 @@
+./mini_Gobuster: option requires an argument -- w

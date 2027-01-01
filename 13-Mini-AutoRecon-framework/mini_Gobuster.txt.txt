@@ -1,0 +1,1935 @@
+===================================================
+  Mini Gobuster
+  Target  :  http://localhost:3000
+  Words   :  960
+  Date    :  2027-01-02 01:01
+====================================================
+
+
+[+] 200 → /0
+[+] 200 → /00
+[+] 200 → /01
+[+] 200 → /02
+[+] 200 → /03
+[+] 200 → /1
+[+] 200 → /10
+[+] 200 → /100
+[+] 200 → /1000
+[+] 200 → /123
+[+] 200 → /2
+[+] 200 → /20
+[+] 200 → /200
+[+] 200 → /2000
+[+] 200 → /2001
+[+] 200 → /2002
+[+] 200 → /2003
+[+] 200 → /2004
+[+] 200 → /2005
+[+] 200 → /3
+[+] 200 → /@
+[+] 200 → /Admin
+[+] 200 → /Administration
+[+] 200 → /CVS
+[+] 200 → /CYBERDOCS
+[+] 200 → /CYBERDOCS25
+[+] 200 → /CYBERDOCS31
+[+] 200 → /INSTALL_admin
+[+] 200 → /Log
+[+] 200 → /Logs
+[+] 200 → /Pages
+[+] 200 → /Servlet
+[+] 200 → /Servlets
+[+] 200 → /SiteServer
+[+] 200 → /Sources
+[+] 200 → /Statistics
+[+] 200 → /Stats
+[+] 200 → /W3SVC
+[+] 200 → /W3SVC1
+[+] 200 → /W3SVC2
+[+] 200 → /W3SVC3
+[+] 200 → /WEB-INF
+[+] 200 → /_admin
+[+] 200 → /_pages
+[+] 200 → /a
+[+] 200 → /aa
+[+] 200 → /aaa
+[+] 200 → /abc
+[+] 200 → /about
+[+] 200 → /academic
+[+] 200 → /access
+[+] 200 → /accessgranted
+[+] 200 → /account
+[+] 200 → /accounting
+[+] 200 → /action
+[+] 200 → /actions
+[+] 200 → /active
+[+] 200 → /adm
+[+] 200 → /admin
+[+] 200 → /admin_
+[+] 200 → /admin_login
+[+] 200 → /admin_logon
+[+] 200 → /administrat
+[+] 200 → /administration
+[+] 200 → /administrator
+[+] 200 → /adminlogin
+[+] 200 → /adminlogon
+[+] 200 → /adminsql
+[+] 200 → /admon
+[+] 200 → /adsl
+[+] 200 → /agent
+[+] 200 → /agents
+[+] 200 → /alias
+[+] 200 → /aliases
+[+] 200 → /all
+[+] 200 → /alpha
+[+] 200 → /analog
+[+] 200 → /analyse
+[+] 200 → /announcements
+[+] 200 → /answer
+[+] 200 → /any
+[+] 200 → /apache
+[+] 200 → /app
+[+] 200 → /applet
+[+] 200 → /applets
+[+] 200 → /appliance
+[+] 200 → /application
+[+] 200 → /applications
+[+] 200 → /apps
+[+] 200 → /archive
+[+] 200 → /archives
+[+] 200 → /arrow
+[+] 200 → /asp
+[+] 200 → /aspadmin
+[+] 200 → /assets
+[+] 200 → /attach
+[+] 200 → /attachments
+[+] 200 → /audit
+[+] 200 → /auth
+[+] 200 → /auto
+[+] 200 → /automatic
+[+] 200 → /b
+[+] 200 → /back
+[+] 200 → /back-up
+[+] 200 → /backdoor
+[+] 200 → /backend
+[+] 200 → /backoffice
+[+] 200 → /backup
+[+] 200 → /backups
+[+] 200 → /bak
+[+] 200 → /bak-up
+[+] 200 → /bakup
+[+] 200 → /bank
+[+] 200 → /banks
+[+] 200 → /banner
+[+] 200 → /banners
+[+] 200 → /base
+[+] 200 → /basic
+[+] 200 → /bass
+[+] 200 → /batch
+[+] 200 → /bd
+[+] 200 → /bdata
+[+] 200 → /bea
+[+] 200 → /bean
+[+] 200 → /beans
+[+] 200 → /beta
+[+] 200 → /bill
+[+] 200 → /billing
+[+] 200 → /bin
+[+] 200 → /binaries
+[+] 200 → /biz
+[+] 200 → /blog
+[+] 200 → /blow
+[+] 200 → /board
+[+] 200 → /boards
+[+] 200 → /body
+[+] 200 → /boot
+[+] 200 → /bot
+[+] 200 → /bots
+[+] 200 → /box
+[+] 200 → /boxes
+[+] 200 → /broken
+[+] 200 → /bsd
+[+] 200 → /bug
+[+] 200 → /bugs
+[+] 200 → /build
+[+] 200 → /builder
+[+] 200 → /bulk
+[+] 200 → /buttons
+[+] 200 → /c
+[+] 200 → /cache
+[+] 200 → /cachemgr
+[+] 200 → /cad
+[+] 200 → /can
+[+] 200 → /captcha
+[+] 200 → /car
+[+] 200 → /card
+[+] 200 → /cardinal
+[+] 200 → /cards
+[+] 200 → /carpet
+[+] 200 → /cart
+[+] 200 → /cas
+[+] 200 → /cat
+[+] 200 → /catalog
+[+] 200 → /catalogs
+[+] 200 → /catch
+[+] 200 → /cc
+[+] 200 → /ccs
+[+] 200 → /cd
+[+] 200 → /cdrom
+[+] 200 → /cert
+[+] 200 → /certenroll
+[+] 200 → /certificate
+[+] 200 → /certificates
+[+] 200 → /certs
+[+] 200 → /cfdocs
+[+] 200 → /cfg
+[+] 200 → /cgi
+[+] 200 → /cgi-bin
+[+] 200 → /cgi-bin/
+[+] 200 → /cgi-win
+[+] 200 → /cgibin
+[+] 200 → /chan
+[+] 200 → /change
+[+] 200 → /changepw
+[+] 200 → /channel
+[+] 200 → /chart
+[+] 200 → /chat
+[+] 200 → /cgi-cde
+[+] 200 → /class
+[+] 200 → /classes
+[+] 200 → /classic
+[+] 200 → /classified
+[+] 200 → /classifieds
+[+] 200 → /client
+[+] 200 → /clients
+[+] 200 → /cluster
+[+] 200 → /cm
+[+] 200 → /cmd
+[+] 200 → /code
+[+] 200 → /coffee
+[+] 200 → /coke
+[+] 200 → /command
+[+] 200 → /commerce
+[+] 200 → /commercial
+[+] 200 → /common
+[+] 200 → /component
+[+] 200 → /compose
+[+] 200 → /composer
+[+] 200 → /compressed
+[+] 200 → /comunicator
+[+] 200 → /con
+[+] 200 → /config
+[+] 200 → /configs
+[+] 200 → /configuration
+[+] 200 → /configure
+[+] 200 → /connect
+[+] 200 → /connections
+[+] 200 → /console
+[+] 200 → /constant
+[+] 200 → /constants
+[+] 200 → /contact
+[+] 200 → /contacts
+[+] 200 → /content
+[+] 200 → /contents
+[+] 200 → /control
+[+] 200 → /controller
+[+] 200 → /controlpanel
+[+] 200 → /controls
+[+] 200 → /corba
+[+] 200 → /core
+[+] 200 → /corporate
+[+] 200 → /count
+[+] 200 → /counter
+[+] 200 → /cpanel
+[+] 200 → /create
+[+] 200 → /creation
+[+] 200 → /credit
+[+] 200 → /creditcards
+[+] 200 → /cron
+[+] 200 → /crs
+[+] 200 → /css
+[+] 200 → /customer
+[+] 200 → /customers
+[+] 200 → /cv
+[+] 200 → /cvs
+[+] 200 → /d
+[+] 200 → /daemon
+[+] 200 → /dat
+[+] 200 → /data
+[+] 200 → /database
+[+] 200 → /databases
+[+] 200 → /dav
+[+] 200 → /db
+[+] 200 → /dba
+[+] 200 → /dbase
+[+] 200 → /dbm
+[+] 200 → /dbms
+[+] 200 → /debug
+[+] 200 → /default
+[+] 200 → /delete
+[+] 200 → /deletion
+[+] 200 → /demo
+[+] 200 → /demos
+[+] 200 → /deny
+[+] 200 → /deploy
+[+] 200 → /deployment
+[+] 200 → /design
+[+] 200 → /details
+[+] 200 → /dev
+[+] 200 → /dev60cgi
+[+] 200 → /devel
+[+] 200 → /develop
+[+] 200 → /developement
+[+] 200 → /developers
+[+] 200 → /development
+[+] 200 → /device
+[+] 200 → /devices
+[+] 200 → /devs
+[+] 200 → /diag
+[+] 200 → /dial
+[+] 200 → /dig
+[+] 200 → /dir
+[+] 200 → /directory
+[+] 200 → /discovery
+[+] 200 → /disk
+[+] 200 → /dispatch
+[+] 200 → /dispatcher
+[+] 200 → /dms
+[+] 200 → /dns
+[+] 200 → /doc
+[+] 200 → /docs
+[+] 200 → /docs41
+[+] 200 → /docs51
+[+] 200 → /document
+[+] 200 → /documents
+[+] 200 → /down
+[+] 200 → /download
+[+] 200 → /downloads
+[+] 200 → /draft
+[+] 200 → /dragon
+[+] 200 → /dratfs
+[+] 200 → /driver
+[+] 200 → /dump
+[+] 200 → /dumpenv
+[+] 200 → /e
+[+] 200 → /easy
+[+] 200 → /ebriefs
+[+] 200 → /echannel
+[+] 200 → /ecommerce
+[+] 200 → /edit
+[+] 200 → /editor
+[+] 200 → /element
+[+] 200 → /elements
+[+] 200 → /email
+[+] 200 → /employees
+[+] 200 → /en
+[+] 200 → /eng
+[+] 200 → /engine
+[+] 200 → /english
+[+] 200 → /enterprise
+[+] 200 → /env
+[+] 200 → /environ
+[+] 200 → /environment
+[+] 200 → /error
+[+] 200 → /errors
+[+] 200 → /es
+[+] 200 → /esales
+[+] 200 → /esp
+[+] 200 → /established
+[+] 200 → /esupport
+[+] 200 → /etc
+[+] 200 → /event
+[+] 200 → /events
+[+] 200 → /example
+[+] 200 → /examples
+[+] 200 → /exchange
+[+] 200 → /exe
+[+] 200 → /exec
+[+] 200 → /executable
+[+] 200 → /executables
+[+] 200 → /explorer
+[+] 200 → /export
+[+] 200 → /external
+[+] 200 → /extra
+[+] 200 → /Extranet
+[+] 200 → /extranet
+[+] 200 → /fail
+[+] 200 → /failed
+[+] 200 → /fcgi-bin
+[+] 200 → /feedback
+[+] 200 → /field
+[+] 200 → /file
+[+] 200 → /files
+[+] 200 → /filter
+[+] 200 → /firewall
+[+] 200 → /first
+[+] 200 → /flash
+[+] 200 → /folder
+[+] 200 → /foo
+[+] 200 → /forget
+[+] 200 → /forgot
+[+] 200 → /forgotten
+[+] 200 → /form
+[+] 200 → /format
+[+] 200 → /formhandler
+[+] 200 → /formsend
+[+] 200 → /formupdate
+[+] 200 → /fortune
+[+] 200 → /forum
+[+] 200 → /forums
+[+] 200 → /frame
+[+] 200 → /framework
+[+] 200 → /ftp
+[+] 200 → /fun
+[+] 200 → /function
+[+] 200 → /functions
+[+] 200 → /games
+[+] 200 → /gate
+[+] 200 → /generic
+[+] 200 → /gest
+[+] 200 → /get
+[+] 200 → /global
+[+] 200 → /globalnav
+[+] 200 → /globals
+[+] 200 → /gone
+[+] 200 → /gp
+[+] 200 → /gpapp
+[+] 200 → /granted
+[+] 200 → /graphics
+[+] 200 → /group
+[+] 200 → /groups
+[+] 200 → /guest
+[+] 200 → /guestbook
+[+] 200 → /guests
+[+] 200 → /hack
+[+] 200 → /hacker
+[+] 200 → /handler
+[+] 200 → /hanlder
+[+] 200 → /happening
+[+] 200 → /head
+[+] 200 → /header
+[+] 200 → /headers
+[+] 200 → /hello
+[+] 200 → /helloworld
+[+] 200 → /help
+[+] 200 → /hidden
+[+] 200 → /hide
+[+] 200 → /history
+[+] 200 → /hits
+[+] 200 → /home
+[+] 200 → /homepage
+[+] 200 → /homes
+[+] 200 → /homework
+[+] 200 → /host
+[+] 200 → /hosts
+[+] 200 → /htdocs
+[+] 200 → /htm
+[+] 200 → /html
+[+] 200 → /htmls
+[+] 200 → /ibm
+[+] 200 → /icons
+[+] 200 → /idbc
+[+] 200 → /iis
+[+] 200 → /images
+[+] 200 → /img
+[+] 200 → /import
+[+] 200 → /inbox
+[+] 200 → /inc
+[+] 200 → /include
+[+] 200 → /includes
+[+] 200 → /incoming
+[+] 200 → /incs
+[+] 200 → /index
+[+] 200 → /index2
+[+] 200 → /index_adm
+[+] 200 → /index_admin
+[+] 200 → /indexes
+[+] 200 → /info
+[+] 200 → /information
+[+] 200 → /ingres
+[+] 200 → /ingress
+[+] 200 → /ini
+[+] 200 → /init
+[+] 200 → /input
+[+] 200 → /install
+[+] 200 → /installation
+[+] 200 → /interactive
+[+] 200 → /internal
+[+] 200 → /internet
+[+] 200 → /intranet
+[+] 200 → /intro
+[+] 200 → /inventory
+[+] 200 → /invitation
+[+] 200 → /invite
+[+] 200 → /ipp
+[+] 200 → /ips
+[+] 200 → /j
+[+] 200 → /java
+[+] 200 → /java-sys
+[+] 200 → /javascript
+[+] 200 → /jdbc
+[+] 200 → /job
+[+] 200 → /join
+[+] 200 → /jrun
+[+] 200 → /js
+[+] 200 → /jsp
+[+] 200 → /jsps
+[+] 200 → /jsr
+[+] 200 → /keep
+[+] 200 → /kept
+[+] 200 → /kernel
+[+] 200 → /key
+[+] 200 → /lab
+[+] 200 → /labs
+[+] 200 → /launch
+[+] 200 → /launchpage
+[+] 200 → /ldap
+[+] 200 → /left
+[+] 200 → /level
+[+] 200 → /lib
+[+] 200 → /libraries
+[+] 200 → /library
+[+] 200 → /libs
+[+] 200 → /link
+[+] 200 → /links
+[+] 200 → /linux
+[+] 200 → /list
+[+] 200 → /load
+[+] 200 → /loader
+[+] 200 → /lock
+[+] 200 → /lockout
+[+] 200 → /log
+[+] 200 → /logfile
+[+] 200 → /logfiles
+[+] 200 → /logger
+[+] 200 → /logging
+[+] 200 → /login
+[+] 200 → /logo
+[+] 200 → /logon
+[+] 200 → /logout
+[+] 200 → /logs
+[+] 200 → /lost%2Bfound
+[+] 200 → /ls
+[+] 200 → /magic
+[+] 200 → /mail
+[+] 200 → /mailbox
+[+] 200 → /maillist
+[+] 200 → /main
+[+] 200 → /maint
+[+] 200 → /makefile
+[+] 200 → /man
+[+] 200 → /manage
+[+] 200 → /management
+[+] 200 → /manager
+[+] 200 → /manual
+[+] 200 → /map
+[+] 200 → /market
+[+] 200 → /marketing
+[+] 200 → /master
+[+] 200 → /mbo
+[+] 200 → /mdb
+[+] 200 → /me
+[+] 200 → /member
+[+] 200 → /members
+[+] 200 → /memory
+[+] 200 → /menu
+[+] 200 → /message
+[+] 200 → /messages
+[+] 200 → /messaging
+[+] 200 → /meta
+[+] 200 → /metabase
+[+] 200 → /mgr
+[+] 200 → /mine
+[+] 200 → /minimum
+[+] 200 → /mirror
+[+] 200 → /mirrors
+[+] 200 → /misc
+[+] 200 → /mkstats
+[+] 200 → /model
+[+] 200 → /modem
+[+] 200 → /module
+[+] 200 → /modules
+[+] 200 → /monitor
+[+] 200 → /mount
+[+] 200 → /mp3
+[+] 200 → /mp3s
+[+] 200 → /mqseries
+[+] 200 → /mrtg
+[+] 200 → /ms
+[+] 200 → /ms-sql
+[+] 200 → /msql
+[+] 200 → /mssql
+[+] 200 → /music
+[+] 200 → /my
+[+] 200 → /my-sql
+[+] 200 → /mysql
+[+] 200 → /names
+[+] 200 → /navigation
+[+] 200 → /ne
+[+] 200 → /net
+[+] 200 → /netscape
+[+] 200 → /netstat
+[+] 200 → /network
+[+] 200 → /new
+[+] 200 → /news
+[+] 200 → /next
+[+] 200 → /nl
+[+] 200 → /nobody
+[+] 200 → /notes
+[+] 200 → /novell
+[+] 200 → /nul
+[+] 200 → /null
+[+] 200 → /number
+[+] 200 → /object
+[+] 200 → /objects
+[+] 200 → /odbc
+[+] 200 → /of
+[+] 200 → /off
+[+] 200 → /office
+[+] 200 → /ogl
+[+] 200 → /old
+[+] 200 → /oldie
+[+] 200 → /on
+[+] 200 → /online
+[+] 200 → /open
+[+] 200 → /openapp
+[+] 200 → /openfile
+[+] 200 → /operator
+[+] 200 → /oracle
+[+] 200 → /oradata
+[+] 200 → /order
+[+] 200 → /orders
+[+] 200 → /outgoing
+[+] 200 → /output
+[+] 200 → /pad
+[+] 200 → /page
+[+] 200 → /pages
+[+] 200 → /pam
+[+] 200 → /panel
+[+] 200 → /paper
+[+] 200 → /papers
+[+] 200 → /pass
+[+] 200 → /passes
+[+] 200 → /passw
+[+] 200 → /passwd
+[+] 200 → /passwor
+[+] 200 → /password
+[+] 200 → /passwords
+[+] 200 → /path
+[+] 200 → /pdf
+[+] 200 → /perl
+[+] 200 → /perl5
+[+] 200 → /personal
+[+] 200 → /personals
+[+] 200 → /pgsql
+[+] 200 → /phone
+[+] 200 → /php
+[+] 200 → /phpMyAdmin
+[+] 200 → /phpmyadmin
+[+] 200 → /pics
+[+] 200 → /ping
+[+] 200 → /pix
+[+] 200 → /pl
+[+] 200 → /pls
+[+] 200 → /plx
+[+] 200 → /pol
+[+] 200 → /policy
+[+] 200 → /poll
+[+] 200 → /pop
+[+] 200 → /portal
+[+] 200 → /portlet
+[+] 200 → /portlets
+[+] 200 → /post
+[+] 200 → /postgres
+[+] 200 → /power
+[+] 200 → /press
+[+] 200 → /preview
+[+] 200 → /print
+[+] 200 → /printenv
+[+] 200 → /priv
+[+] 200 → /private
+[+] 200 → /privs
+[+] 200 → /process
+[+] 200 → /processform
+[+] 200 → /prod
+[+] 200 → /production
+[+] 200 → /products
+[+] 200 → /professor
+[+] 200 → /program
+[+] 200 → /project
+[+] 200 → /proof
+[+] 200 → /properties
+[+] 200 → /protect
+[+] 200 → /protected
+[+] 200 → /proxy
+[+] 200 → /ps
+[+] 200 → /pub
+[+] 200 → /public
+[+] 200 → /publish
+[+] 200 → /publisher
+[+] 200 → /purchase
+[+] 200 → /purchases
+[+] 200 → /put
+[+] 200 → /pw
+[+] 200 → /pwd
+[+] 200 → /python
+[+] 200 → /query
+[+] 200 → /queue
+[+] 200 → /quote
+[+] 200 → /ramon
+[+] 200 → /random
+[+] 200 → /rank
+[+] 200 → /rcs
+[+] 200 → /readme
+[+] 200 → /redir
+[+] 200 → /reference
+[+] 200 → /references
+[+] 200 → /reg
+[+] 200 → /reginternal
+[+] 200 → /regional
+[+] 200 → /register
+[+] 200 → /registered
+[+] 200 → /release
+[+] 200 → /remind
+[+] 200 → /reminder
+[+] 200 → /remote
+[+] 200 → /removed
+[+] 200 → /report
+[+] 200 → /reports
+[+] 200 → /requisite
+[+] 200 → /research
+[+] 200 → /reseller
+[+] 200 → /resource
+[+] 200 → /resources
+[+] 200 → /responder
+[+] 200 → /retail
+[+] 200 → /right
+[+] 200 → /robot
+[+] 200 → /robotics
+[+] 200 → /root
+[+] 200 → /route
+[+] 200 → /router
+[+] 200 → /rpc
+[+] 200 → /rss
+[+] 200 → /rules
+[+] 200 → /run
+[+] 200 → /sales
+[+] 200 → /sample
+[+] 200 → /samples
+[+] 200 → /save
+[+] 200 → /saved
+[+] 200 → /schema
+[+] 200 → /scr
+[+] 200 → /scratc
+[+] 200 → /script
+[+] 200 → /scripts
+[+] 200 → /sdk
+[+] 200 → /search
+[+] 200 → /secret
+[+] 200 → /secrets
+[+] 200 → /section
+[+] 200 → /sections
+[+] 200 → /secure
+[+] 200 → /secured
+[+] 200 → /security
+[+] 200 → /select
+[+] 200 → /sell
+[+] 200 → /send
+[+] 200 → /sendmail
+[+] 200 → /sensepost
+[+] 200 → /sensor
+[+] 200 → /sent
+[+] 200 → /server
+[+] 200 → /server_stats
+[+] 200 → /servers
+[+] 200 → /service
+[+] 200 → /services
+[+] 200 → /servlet
+[+] 200 → /servlets
+[+] 200 → /session
+[+] 200 → /sessions
+[+] 200 → /set
+[+] 200 → /setting
+[+] 200 → /settings
+[+] 200 → /setup
+[+] 200 → /share
+[+] 200 → /shared
+[+] 200 → /shell
+[+] 200 → /shit
+[+] 200 → /shop
+[+] 200 → /shopper
+[+] 200 → /show
+[+] 200 → /showcode
+[+] 200 → /shtml
+[+] 200 → /sign
+[+] 200 → /signature
+[+] 200 → /signin
+[+] 200 → /simple
+[+] 200 → /single
+[+] 200 → /site
+[+] 200 → /sitemap
+[+] 200 → /sites
+[+] 200 → /small
+[+] 200 → /snoop
+[+] 200 → /soap
+[+] 200 → /soapdocs
+[+] 200 → /software
+[+] 200 → /solaris
+[+] 200 → /solutions
+[+] 200 → /somebody
+[+] 200 → /source
+[+] 200 → /sources
+[+] 200 → /spain
+[+] 200 → /spanish
+[+] 200 → /sql
+[+] 200 → /sqladmin
+[+] 200 → /src
+[+] 200 → /srchad
+[+] 200 → /srv
+[+] 200 → /ssi
+[+] 200 → /ssl
+[+] 200 → /staff
+[+] 200 → /start
+[+] 200 → /startpage
+[+] 200 → /stat
+[+] 200 → /statistic
+[+] 200 → /statistics
+[+] 200 → /stats
+[+] 200 → /status
+[+] 200 → /stop
+[+] 200 → /store
+[+] 200 → /story
+[+] 200 → /string
+[+] 200 → /student
+[+] 200 → /stuff
+[+] 200 → /style
+[+] 200 → /stylesheet
+[+] 200 → /stylesheets
+[+] 200 → /submit
+[+] 200 → /submitter
+[+] 200 → /sun
+[+] 200 → /super
+[+] 200 → /support
+[+] 200 → /supported
+[+] 200 → /survey
+[+] 200 → /svc
+[+] 200 → /svn
+[+] 200 → /svr
+[+] 200 → /sw
+[+] 200 → /sys
+[+] 200 → /sysadmin
+[+] 200 → /system
+[+] 200 → /table
+[+] 200 → /tag
+[+] 200 → /tape
+[+] 200 → /tar
+[+] 200 → /target
+[+] 200 → /tech
+[+] 200 → /temp
+[+] 200 → /template
+[+] 200 → /templates
+[+] 200 → /temporal
+[+] 200 → /temps
+[+] 200 → /terminal
+[+] 200 → /test
+[+] 200 → /testing
+[+] 200 → /tests
+[+] 200 → /text
+[+] 200 → /texts
+[+] 200 → /ticket
+[+] 200 → /tmp
+[+] 200 → /today
+[+] 200 → /tool
+[+] 200 → /toolbar
+[+] 200 → /tools
+[+] 200 → /top
+[+] 200 → /topics
+[+] 200 → /tour
+[+] 200 → /tpv
+[+] 200 → /trace
+[+] 200 → /traffic
+[+] 200 → /transactions
+[+] 200 → /transfer
+[+] 200 → /transport
+[+] 200 → /trap
+[+] 200 → /trash
+[+] 200 → /tree
+[+] 200 → /trees
+[+] 200 → /tutorial
+[+] 200 → /uddi
+[+] 200 → /uninstall
+[+] 200 → /unix
+[+] 200 → /up
+[+] 200 → /update
+[+] 200 → /updates
+[+] 200 → /upload
+[+] 200 → /uploader
+[+] 200 → /uploads
+[+] 200 → /usage
+[+] 200 → /user
+[+] 200 → /users
+[+] 200 → /usr
+[+] 200 → /ustats
+[+] 200 → /util
+[+] 200 → /utilities
+[+] 200 → /utility
+[+] 200 → /utils
+[+] 200 → /validation
+[+] 200 → /validatior
+[+] 200 → /vap
+[+] 200 → /var
+[+] 200 → /vb
+[+] 200 → /vbs
+[+] 200 → /vbscript
+[+] 200 → /vbscripts
+[+] 200 → /vfs
+[+] 200 → /view
+[+] 200 → /viewer
+[+] 200 → /views
+[+] 200 → /virtual
+[+] 200 → /visitor
+[+] 200 → /vpn
+[+] 200 → /w
+[+] 200 → /w3
+[+] 200 → /w3c
+[+] 200 → /warez
+[+] 200 → /wdav
+[+] 200 → /web
+[+] 200 → /webaccess
+[+] 200 → /webadmin
+[+] 200 → /webapp
+[+] 200 → /webboard
+[+] 200 → /webcart
+[+] 200 → /webdata
+[+] 200 → /webdav
+[+] 200 → /webdist
+[+] 200 → /webhits
+[+] 200 → /weblog
+[+] 200 → /weblogic
+[+] 200 → /weblogs
+[+] 200 → /webmail
+[+] 200 → /webmaster
+[+] 200 → /websearch
+[+] 200 → /website
+[+] 200 → /webstat
+[+] 200 → /webstats
+[+] 200 → /webvpn
+[+] 200 → /welcome
+[+] 200 → /wellcome
+[+] 200 → /whatever
+[+] 200 → /whatnot
+[+] 200 → /whois
+[+] 200 → /will
+[+] 200 → /win
+[+] 200 → /windows
+[+] 200 → /word
+[+] 200 → /wordpress
+[+] 200 → /work
+[+] 200 → /workplace
+[+] 200 → /workshop
+[+] 200 → /wp
+[+] 200 → /wstats
+[+] 200 → /wusage
+[+] 200 → /www
+[+] 200 → /wwwboard
+[+] 200 → /wwwjoin
+[+] 200 → /wwwlog
+[+] 200 → /wwwstats
+[+] 200 → /xcache
+[+] 200 → /xfer
+[+] 200 → /xml
+[+] 200 → /xmlrpc
+[+] 200 → /xsl
+[+] 200 → /xsql
+[+] 200 → /xyz
+[+] 200 → /zap
+[+] 200 → /zip
+[+] 200 → /zipfiles
+[+] 200 → /zips
+[+] 200 → /~adm
+[+] 200 → /~admin
+[+] 200 → /~administrator
+[+] 200 → /~bin
+[+] 200 → /~ftp
+[+] 200 → /~guest
+[+] 200 → /~mail
+[+] 200 → /~operator
+[+] 200 → /~root
+[+] 200 → /~sys
+[+] 200 → /~sysadm
+[+] 200 → /~sysadmin
+[+] 200 → /~test
+[+] 200 → /~user
+[+] 200 → /~webmaster
+[+] 200 → /~www
+
+
+====================================
+
+
+[FOUND ENDPOINTS]
+
+[+] /0
+[+] /00
+[+] /01
+[+] /02
+[+] /03
+[+] /1
+[+] /10
+[+] /100
+[+] /1000
+[+] /123
+[+] /2
+[+] /20
+[+] /200
+[+] /2000
+[+] /2001
+[+] /2002
+[+] /2003
+[+] /2004
+[+] /2005
+[+] /3
+[+] /@
+[+] /Admin
+[+] /Administration
+[+] /CVS
+[+] /CYBERDOCS
+[+] /CYBERDOCS25
+[+] /CYBERDOCS31
+[+] /INSTALL_admin
+[+] /Log
+[+] /Logs
+[+] /Pages
+[+] /Servlet
+[+] /Servlets
+[+] /SiteServer
+[+] /Sources
+[+] /Statistics
+[+] /Stats
+[+] /W3SVC
+[+] /W3SVC1
+[+] /W3SVC2
+[+] /W3SVC3
+[+] /WEB-INF
+[+] /_admin
+[+] /_pages
+[+] /a
+[+] /aa
+[+] /aaa
+[+] /abc
+[+] /about
+[+] /academic
+[+] /access
+[+] /accessgranted
+[+] /account
+[+] /accounting
+[+] /action
+[+] /actions
+[+] /active
+[+] /adm
+[+] /admin
+[+] /admin_
+[+] /admin_login
+[+] /admin_logon
+[+] /administrat
+[+] /administration
+[+] /administrator
+[+] /adminlogin
+[+] /adminlogon
+[+] /adminsql
+[+] /admon
+[+] /adsl
+[+] /agent
+[+] /agents
+[+] /alias
+[+] /aliases
+[+] /all
+[+] /alpha
+[+] /analog
+[+] /analyse
+[+] /announcements
+[+] /answer
+[+] /any
+[+] /apache
+[+] /app
+[+] /applet
+[+] /applets
+[+] /appliance
+[+] /application
+[+] /applications
+[+] /apps
+[+] /archive
+[+] /archives
+[+] /arrow
+[+] /asp
+[+] /aspadmin
+[+] /assets
+[+] /attach
+[+] /attachments
+[+] /audit
+[+] /auth
+[+] /auto
+[+] /automatic
+[+] /b
+[+] /back
+[+] /back-up
+[+] /backdoor
+[+] /backend
+[+] /backoffice
+[+] /backup
+[+] /backups
+[+] /bak
+[+] /bak-up
+[+] /bakup
+[+] /bank
+[+] /banks
+[+] /banner
+[+] /banners
+[+] /base
+[+] /basic
+[+] /bass
+[+] /batch
+[+] /bd
+[+] /bdata
+[+] /bea
+[+] /bean
+[+] /beans
+[+] /beta
+[+] /bill
+[+] /billing
+[+] /bin
+[+] /binaries
+[+] /biz
+[+] /blog
+[+] /blow
+[+] /board
+[+] /boards
+[+] /body
+[+] /boot
+[+] /bot
+[+] /bots
+[+] /box
+[+] /boxes
+[+] /broken
+[+] /bsd
+[+] /bug
+[+] /bugs
+[+] /build
+[+] /builder
+[+] /bulk
+[+] /buttons
+[+] /c
+[+] /cache
+[+] /cachemgr
+[+] /cad
+[+] /can
+[+] /captcha
+[+] /car
+[+] /card
+[+] /cardinal
+[+] /cards
+[+] /carpet
+[+] /cart
+[+] /cas
+[+] /cat
+[+] /catalog
+[+] /catalogs
+[+] /catch
+[+] /cc
+[+] /ccs
+[+] /cd
+[+] /cdrom
+[+] /cert
+[+] /certenroll
+[+] /certificate
+[+] /certificates
+[+] /certs
+[+] /cfdocs
+[+] /cfg
+[+] /cgi
+[+] /cgi-bin
+[+] /cgi-bin/
+[+] /cgi-win
+[+] /cgibin
+[+] /chan
+[+] /change
+[+] /changepw
+[+] /channel
+[+] /chart
+[+] /chat
+[+] /cgi-cde
+[+] /class
+[+] /classes
+[+] /classic
+[+] /classified
+[+] /classifieds
+[+] /client
+[+] /clients
+[+] /cluster
+[+] /cm
+[+] /cmd
+[+] /code
+[+] /coffee
+[+] /coke
+[+] /command
+[+] /commerce
+[+] /commercial
+[+] /common
+[+] /component
+[+] /compose
+[+] /composer
+[+] /compressed
+[+] /comunicator
+[+] /con
+[+] /config
+[+] /configs
+[+] /configuration
+[+] /configure
+[+] /connect
+[+] /connections
+[+] /console
+[+] /constant
+[+] /constants
+[+] /contact
+[+] /contacts
+[+] /content
+[+] /contents
+[+] /control
+[+] /controller
+[+] /controlpanel
+[+] /controls
+[+] /corba
+[+] /core
+[+] /corporate
+[+] /count
+[+] /counter
+[+] /cpanel
+[+] /create
+[+] /creation
+[+] /credit
+[+] /creditcards
+[+] /cron
+[+] /crs
+[+] /css
+[+] /customer
+[+] /customers
+[+] /cv
+[+] /cvs
+[+] /d
+[+] /daemon
+[+] /dat
+[+] /data
+[+] /database
+[+] /databases
+[+] /dav
+[+] /db
+[+] /dba
+[+] /dbase
+[+] /dbm
+[+] /dbms
+[+] /debug
+[+] /default
+[+] /delete
+[+] /deletion
+[+] /demo
+[+] /demos
+[+] /deny
+[+] /deploy
+[+] /deployment
+[+] /design
+[+] /details
+[+] /dev
+[+] /dev60cgi
+[+] /devel
+[+] /develop
+[+] /developement
+[+] /developers
+[+] /development
+[+] /device
+[+] /devices
+[+] /devs
+[+] /diag
+[+] /dial
+[+] /dig
+[+] /dir
+[+] /directory
+[+] /discovery
+[+] /disk
+[+] /dispatch
+[+] /dispatcher
+[+] /dms
+[+] /dns
+[+] /doc
+[+] /docs
+[+] /docs41
+[+] /docs51
+[+] /document
+[+] /documents
+[+] /down
+[+] /download
+[+] /downloads
+[+] /draft
+[+] /dragon
+[+] /dratfs
+[+] /driver
+[+] /dump
+[+] /dumpenv
+[+] /e
+[+] /easy
+[+] /ebriefs
+[+] /echannel
+[+] /ecommerce
+[+] /edit
+[+] /editor
+[+] /element
+[+] /elements
+[+] /email
+[+] /employees
+[+] /en
+[+] /eng
+[+] /engine
+[+] /english
+[+] /enterprise
+[+] /env
+[+] /environ
+[+] /environment
+[+] /error
+[+] /errors
+[+] /es
+[+] /esales
+[+] /esp
+[+] /established
+[+] /esupport
+[+] /etc
+[+] /event
+[+] /events
+[+] /example
+[+] /examples
+[+] /exchange
+[+] /exe
+[+] /exec
+[+] /executable
+[+] /executables
+[+] /explorer
+[+] /export
+[+] /external
+[+] /extra
+[+] /Extranet
+[+] /extranet
+[+] /fail
+[+] /failed
+[+] /fcgi-bin
+[+] /feedback
+[+] /field
+[+] /file
+[+] /files
+[+] /filter
+[+] /firewall
+[+] /first
+[+] /flash
+[+] /folder
+[+] /foo
+[+] /forget
+[+] /forgot
+[+] /forgotten
+[+] /form
+[+] /format
+[+] /formhandler
+[+] /formsend
+[+] /formupdate
+[+] /fortune
+[+] /forum
+[+] /forums
+[+] /frame
+[+] /framework
+[+] /ftp
+[+] /fun
+[+] /function
+[+] /functions
+[+] /games
+[+] /gate
+[+] /generic
+[+] /gest
+[+] /get
+[+] /global
+[+] /globalnav
+[+] /globals
+[+] /gone
+[+] /gp
+[+] /gpapp
+[+] /granted
+[+] /graphics
+[+] /group
+[+] /groups
+[+] /guest
+[+] /guestbook
+[+] /guests
+[+] /hack
+[+] /hacker
+[+] /handler
+[+] /hanlder
+[+] /happening
+[+] /head
+[+] /header
+[+] /headers
+[+] /hello
+[+] /helloworld
+[+] /help
+[+] /hidden
+[+] /hide
+[+] /history
+[+] /hits
+[+] /home
+[+] /homepage
+[+] /homes
+[+] /homework
+[+] /host
+[+] /hosts
+[+] /htdocs
+[+] /htm
+[+] /html
+[+] /htmls
+[+] /ibm
+[+] /icons
+[+] /idbc
+[+] /iis
+[+] /images
+[+] /img
+[+] /import
+[+] /inbox
+[+] /inc
+[+] /include
+[+] /includes
+[+] /incoming
+[+] /incs
+[+] /index
+[+] /index2
+[+] /index_adm
+[+] /index_admin
+[+] /indexes
+[+] /info
+[+] /information
+[+] /ingres
+[+] /ingress
+[+] /ini
+[+] /init
+[+] /input
+[+] /install
+[+] /installation
+[+] /interactive
+[+] /internal
+[+] /internet
+[+] /intranet
+[+] /intro
+[+] /inventory
+[+] /invitation
+[+] /invite
+[+] /ipp
+[+] /ips
+[+] /j
+[+] /java
+[+] /java-sys
+[+] /javascript
+[+] /jdbc
+[+] /job
+[+] /join
+[+] /jrun
+[+] /js
+[+] /jsp
+[+] /jsps
+[+] /jsr
+[+] /keep
+[+] /kept
+[+] /kernel
+[+] /key
+[+] /lab
+[+] /labs
+[+] /launch
+[+] /launchpage
+[+] /ldap
+[+] /left
+[+] /level
+[+] /lib
+[+] /libraries
+[+] /library
+[+] /libs
+[+] /link
+[+] /links
+[+] /linux
+[+] /list
+[+] /load
+[+] /loader
+[+] /lock
+[+] /lockout
+[+] /log
+[+] /logfile
+[+] /logfiles
+[+] /logger
+[+] /logging
+[+] /login
+[+] /logo
+[+] /logon
+[+] /logout
+[+] /logs
+[+] /lost%2Bfound
+[+] /ls
+[+] /magic
+[+] /mail
+[+] /mailbox
+[+] /maillist
+[+] /main
+[+] /maint
+[+] /makefile
+[+] /man
+[+] /manage
+[+] /management
+[+] /manager
+[+] /manual
+[+] /map
+[+] /market
+[+] /marketing
+[+] /master
+[+] /mbo
+[+] /mdb
+[+] /me
+[+] /member
+[+] /members
+[+] /memory
+[+] /menu
+[+] /message
+[+] /messages
+[+] /messaging
+[+] /meta
+[+] /metabase
+[+] /mgr
+[+] /mine
+[+] /minimum
+[+] /mirror
+[+] /mirrors
+[+] /misc
+[+] /mkstats
+[+] /model
+[+] /modem
+[+] /module
+[+] /modules
+[+] /monitor
+[+] /mount
+[+] /mp3
+[+] /mp3s
+[+] /mqseries
+[+] /mrtg
+[+] /ms
+[+] /ms-sql
+[+] /msql
+[+] /mssql
+[+] /music
+[+] /my
+[+] /my-sql
+[+] /mysql
+[+] /names
+[+] /navigation
+[+] /ne
+[+] /net
+[+] /netscape
+[+] /netstat
+[+] /network
+[+] /new
+[+] /news
+[+] /next
+[+] /nl
+[+] /nobody
+[+] /notes
+[+] /novell
+[+] /nul
+[+] /null
+[+] /number
+[+] /object
+[+] /objects
+[+] /odbc
+[+] /of
+[+] /off
+[+] /office
+[+] /ogl
+[+] /old
+[+] /oldie
+[+] /on
+[+] /online
+[+] /open
+[+] /openapp
+[+] /openfile
+[+] /operator
+[+] /oracle
+[+] /oradata
+[+] /order
+[+] /orders
+[+] /outgoing
+[+] /output
+[+] /pad
+[+] /page
+[+] /pages
+[+] /pam
+[+] /panel
+[+] /paper
+[+] /papers
+[+] /pass
+[+] /passes
+[+] /passw
+[+] /passwd
+[+] /passwor
+[+] /password
+[+] /passwords
+[+] /path
+[+] /pdf
+[+] /perl
+[+] /perl5
+[+] /personal
+[+] /personals
+[+] /pgsql
+[+] /phone
+[+] /php
+[+] /phpMyAdmin
+[+] /phpmyadmin
+[+] /pics
+[+] /ping
+[+] /pix
+[+] /pl
+[+] /pls
+[+] /plx
+[+] /pol
+[+] /policy
+[+] /poll
+[+] /pop
+[+] /portal
+[+] /portlet
+[+] /portlets
+[+] /post
+[+] /postgres
+[+] /power
+[+] /press
+[+] /preview
+[+] /print
+[+] /printenv
+[+] /priv
+[+] /private
+[+] /privs
+[+] /process
+[+] /processform
+[+] /prod
+[+] /production
+[+] /products
+[+] /professor
+[+] /program
+[+] /project
+[+] /proof
+[+] /properties
+[+] /protect
+[+] /protected
+[+] /proxy
+[+] /ps
+[+] /pub
+[+] /public
+[+] /publish
+[+] /publisher
+[+] /purchase
+[+] /purchases
+[+] /put
+[+] /pw
+[+] /pwd
+[+] /python
+[+] /query
+[+] /queue
+[+] /quote
+[+] /ramon
+[+] /random
+[+] /rank
+[+] /rcs
+[+] /readme
+[+] /redir
+[+] /reference
+[+] /references
+[+] /reg
+[+] /reginternal
+[+] /regional
+[+] /register
+[+] /registered
+[+] /release
+[+] /remind
+[+] /reminder
+[+] /remote
+[+] /removed
+[+] /report
+[+] /reports
+[+] /requisite
+[+] /research
+[+] /reseller
+[+] /resource
+[+] /resources
+[+] /responder
+[+] /retail
+[+] /right
+[+] /robot
+[+] /robotics
+[+] /root
+[+] /route
+[+] /router
+[+] /rpc
+[+] /rss
+[+] /rules
+[+] /run
+[+] /sales
+[+] /sample
+[+] /samples
+[+] /save
+[+] /saved
+[+] /schema
+[+] /scr
+[+] /scratc
+[+] /script
+[+] /scripts
+[+] /sdk
+[+] /search
+[+] /secret
+[+] /secrets
+[+] /section
+[+] /sections
+[+] /secure
+[+] /secured
+[+] /security
+[+] /select
+[+] /sell
+[+] /send
+[+] /sendmail
+[+] /sensepost
+[+] /sensor
+[+] /sent
+[+] /server
+[+] /server_stats
+[+] /servers
+[+] /service
+[+] /services
+[+] /servlet
+[+] /servlets
+[+] /session
+[+] /sessions
+[+] /set
+[+] /setting
+[+] /settings
+[+] /setup
+[+] /share
+[+] /shared
+[+] /shell
+[+] /shit
+[+] /shop
+[+] /shopper
+[+] /show
+[+] /showcode
+[+] /shtml
+[+] /sign
+[+] /signature
+[+] /signin
+[+] /simple
+[+] /single
+[+] /site
+[+] /sitemap
+[+] /sites
+[+] /small
+[+] /snoop
+[+] /soap
+[+] /soapdocs
+[+] /software
+[+] /solaris
+[+] /solutions
+[+] /somebody
+[+] /source
+[+] /sources
+[+] /spain
+[+] /spanish
+[+] /sql
+[+] /sqladmin
+[+] /src
+[+] /srchad
+[+] /srv
+[+] /ssi
+[+] /ssl
+[+] /staff
+[+] /start
+[+] /startpage
+[+] /stat
+[+] /statistic
+[+] /statistics
+[+] /stats
+[+] /status
+[+] /stop
+[+] /store
+[+] /story
+[+] /string
+[+] /student
+[+] /stuff
+[+] /style
+[+] /stylesheet
+[+] /stylesheets
+[+] /submit
+[+] /submitter
+[+] /sun
+[+] /super
+[+] /support
+[+] /supported
+[+] /survey
+[+] /svc
+[+] /svn
+[+] /svr
+[+] /sw
+[+] /sys
+[+] /sysadmin
+[+] /system
+[+] /table
+[+] /tag
+[+] /tape
+[+] /tar
+[+] /target
+[+] /tech
+[+] /temp
+[+] /template
+[+] /templates
+[+] /temporal
+[+] /temps
+[+] /terminal
+[+] /test
+[+] /testing
+[+] /tests
+[+] /text
+[+] /texts
+[+] /ticket
+[+] /tmp
+[+] /today
+[+] /tool
+[+] /toolbar
+[+] /tools
+[+] /top
+[+] /topics
+[+] /tour
+[+] /tpv
+[+] /trace
+[+] /traffic
+[+] /transactions
+[+] /transfer
+[+] /transport
+[+] /trap
+[+] /trash
+[+] /tree
+[+] /trees
+[+] /tutorial
+[+] /uddi
+[+] /uninstall
+[+] /unix
+[+] /up
+[+] /update
+[+] /updates
+[+] /upload
+[+] /uploader
+[+] /uploads
+[+] /usage
+[+] /user
+[+] /users
+[+] /usr
+[+] /ustats
+[+] /util
+[+] /utilities
+[+] /utility
+[+] /utils
+[+] /validation
+[+] /validatior
+[+] /vap
+[+] /var
+[+] /vb
+[+] /vbs
+[+] /vbscript
+[+] /vbscripts
+[+] /vfs
+[+] /view
+[+] /viewer
+[+] /views
+[+] /virtual
+[+] /visitor
+[+] /vpn
+[+] /w
+[+] /w3
+[+] /w3c
+[+] /warez
+[+] /wdav
+[+] /web
+[+] /webaccess
+[+] /webadmin
+[+] /webapp
+[+] /webboard
+[+] /webcart
+[+] /webdata
+[+] /webdav
+[+] /webdist
+[+] /webhits
+[+] /weblog
+[+] /weblogic
+[+] /weblogs
+[+] /webmail
+[+] /webmaster
+[+] /websearch
+[+] /website
+[+] /webstat
+[+] /webstats
+[+] /webvpn
+[+] /welcome
+[+] /wellcome
+[+] /whatever
+[+] /whatnot
+[+] /whois
+[+] /will
+[+] /win
+[+] /windows
+[+] /word
+[+] /wordpress
+[+] /work
+[+] /workplace
+[+] /workshop
+[+] /wp
+[+] /wstats
+[+] /wusage
+[+] /www
+[+] /wwwboard
+[+] /wwwjoin
+[+] /wwwlog
+[+] /wwwstats
+[+] /xcache
+[+] /xfer
+[+] /xml
+[+] /xmlrpc
+[+] /xsl
+[+] /xsql
+[+] /xyz
+[+] /zap
+[+] /zip
+[+] /zipfiles
+[+] /zips
+[+] /~adm
+[+] /~admin
+[+] /~administrator
+[+] /~bin
+[+] /~ftp
+[+] /~guest
+[+] /~mail
+[+] /~operator
+[+] /~root
+[+] /~sys
+[+] /~sysadm
+[+] /~sysadmin
+[+] /~test
+[+] /~user
+[+] /~webmaster
+[+] /~www
+
+=====================================
+
+
+=====================================
+[*] Found      : 956
+[*] Tested     : 960
+=====================================
