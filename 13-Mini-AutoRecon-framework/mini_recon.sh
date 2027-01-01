@@ -172,8 +172,9 @@ Running_Modules(){
 
 		mini_whatweb.sh)
 
+			scrp=$(find /home/knight/Projects/linux-labs/mini_projects -name "$mod")
 
-
+			trim_filename="${mod%.sh}"
 		;;
 		esac
 
