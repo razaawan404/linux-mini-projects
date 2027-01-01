@@ -184,7 +184,7 @@ Running_Modules(){
 			echo "[MODULE] $mod"
                         echo "[*] Running..."
 
-
+			$scrp -u
 		;;
 		esac
 
